@@ -55,19 +55,22 @@ Lessico vietato: mare cristallino, spiagge bianche, angolo di paradiso, location
 
 ## Struttura della pagina
 
-L'obiettivo è la richiesta a una struttura (`preventivo_submit`). Nove blocchi, nulla di più senza un motivo: hero con quiz e ricerca a un campo, risultati dopo il quiz, "Che vacanza hai in testa?", "Due mari", "Dove dormire" con le strutture e poi le offerte del momento, la celebrazione del Salento (`.salento`), il perché di Salento.it (`.perche`), tre domande, chiusura. In "Due mari" ogni marina è un link alla sua destinazione. Le tessere di "Che vacanza hai in testa?" portano alle pagine `occasioni/`.
+L'obiettivo è la richiesta a una struttura (`preventivo_submit`). Nove blocchi, nulla di più senza un motivo: hero con quiz e ricerca a un campo, risultati dopo il quiz, "Che vacanza hai in testa?", "Due mari", "Dove dormire" con le strutture e poi le offerte del momento, la celebrazione del Salento (`.salento`), il perché di Salento.it (`.perche`), tre domande, chiusura. In "Due mari", quando i riquadri vanno in colonna (sotto 1040 px), sopra compare il confronto a due colonne Ionio / Adriatico (`.vs`): è lì che vive la contrapposizione su mobile. Il blocco `.perche` è fatto di tre pezzi: il confronto "I portali grandi / Salento.it" (`.noi`, quattro righe, senza nomi di marchi, scritto asciutto perché è vicino ai soldi), la riga dei numeri veri (`.numeri`: 40 destinazioni, 4 domande, 0 €, 1.312 alloggi, da aggiornare se cambiano i dati) e il riquadro della squadra (`.squadra`) con il segnaposto per la foto vera e il pulsante Chi siamo. In "Due mari" ogni marina è un link alla sua destinazione. Le tessere di "Che vacanza hai in testa?" portano alle pagine `occasioni/`.
 
 ## Logica del quiz
 
-- Quattro domande (`DOMANDE`): con chi vieni (più l'interruttore per il cane), quando, cosa non deve mancare (massimo due scelte), trattamento (più gli interruttori senza glutine e vegano, che finiscono nella nota della richiesta e non cambiano il punteggio).
-- L'oggetto `CERVELLO` contiene marine, venti e strutture. Il suo schema ricalca quello del cervello (luoghi, profilo spiaggia, venti, statistiche mensili, tag) e va sostituito con il JSON raccolto dal form Netlify.
-- Il risultato apre una marina con affinità, due "perché per te", un contro, il consiglio di chi ci vive, la folla per mese e il vento. Le altre due stanno chiuse in una riga. Sotto compaiono subito le strutture filtrate.
+La specifica completa è in `QUIZ.md` (domande, profili, pesi, esclusioni, affinità, cosa si mostra): se cambi `valuta()` o `consiglio()` in `index.html`, aggiorna anche lei.
+
+- Quattro domande (`DOMANDE`): con chi vieni (più l'interruttore per il cane), quando, cosa non deve mancare (massimo due scelte su sette, compresa "Paesi, barocco e cene fuori"), trattamento (più gli interruttori senza glutine e vegano, che finiscono nella nota della richiesta e non cambiano il punteggio).
+- I profili delle 40 destinazioni stanno in `dati/marine.json` (una riga per cartella di `salento/`: tipo, costa, spiaggia, fondale, minuti dal mare, folla per mese, sera, quiete, tuffi, cultura, prezzo, cane, a piedi, base, tre testi, destinazioni vicine). `python3 -I _generatore/quiz.py` li copia nel blocco `marine:inizio` / `marine:fine` di `CERVELLO`, aggiunge il conteggio degli alloggi veri da `dati/alloggi.json` e riscrive la tabella in fondo a `QUIZ.md`. Poi vanno rilanciati `home_zi_cosimo.py` e `menu.py`. Non modificare il blocco a mano.
+- I valori dei profili sono dedotti dai testi delle pagine e vanno verificati da chi conosce i posti.
+- Il risultato apre una destinazione con affinità, due "perché per te", un contro, il consiglio di chi ci vive, la folla per mese e il vento. Le altre due stanno chiuse in una riga. Sotto compaiono subito le strutture filtrate; se nella destinazione ce ne sono meno di due, si aggiungono quelle delle `vicine`.
 - La richiesta di preventivo ha due passi: date e persone, poi nome e contatto (email o WhatsApp). Trattamento e note, precompilati dal quiz, stanno sotto "Aggiungi una nota". Porta in campi nascosti UTM, gclid e fbclid.
 - Gli eventi vanno nel `dataLayer`: `quiz_step`, `quiz_complete`, `quiz_marina_select`, `search`, `occasione_click`, `marina_click`, `preventivo_open`, `preventivo_step2`, `preventivo_submit`, `zona_click`, `menu_click`, `filtro_click`, `ordina_click` e `pagina_click` negli elenchi.
 
 ## Da fare
 
-- Sostituire `CERVELLO` con il JSON delle prime 10 marine, quando la raccolta chiude.
+- Far verificare i profili di `dati/marine.json` (numeri e testi) e sostituirli con i dati raccolti, quando la raccolta chiude.
 - Far validare la regola dei venti a chi verifica le marine sul campo. Oggi è: tramontana e levante per lo Ionio, scirocco e maestrale per l'Adriatico.
 - Sostituire le foto segnaposto con quelle vere: strutture, una foto per marina, persone e cucina.
 - Far rileggere a un salentino i consigli (campo `consiglio` delle marine): oggi sono dimostrativi.
@@ -81,7 +84,7 @@ L'obiettivo è la richiesta a una struttura (`preventivo_submit`). Nove blocchi,
 
 ## Vocabolario dei tag
 
-Chiuso e uguale per destinazioni e strutture: bambini piccoli, cane, senza glutine, vegano, pensione, silenzio, senza auto, sabbia, scogli, vita serale. Alimenta filtri e collegamenti. Il quiz in home non lo usa ancora.
+Chiuso e uguale per destinazioni e strutture: bambini piccoli, cane, senza glutine, vegano, pensione, silenzio, senza auto, sabbia, scogli, vita serale. Alimenta filtri e collegamenti. Il quiz usa i profili numerici di `dati/marine.json`, non questi tag.
 
 ## Prezzi
 
