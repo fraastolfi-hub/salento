@@ -10,7 +10,7 @@ Principio che non si tocca: **il consiglio non si compra**. Il punteggio usa sol
 |---|---|---|---|---|
 | 1 | `chi` | Con chi vieni? | una sola | `piccoli` Famiglia con bimbi piccoli (sotto i 6 anni) · `ragazzi` Famiglia con ragazzi · `coppia` In coppia · `amici` Con gli amici · `solo` Da solo, per staccare |
 | | `cane` | interruttore "Viene anche il cane" | sì/no | |
-| 2 | `quando` | Quando pensi di venire? | una sola | `giu` Giugno · `lug` Luglio · `ago` Agosto · `set` Settembre · `boh` Non lo so ancora |
+| 2 | `quando` | Quando pensi di venire? | una sola | `apr` Aprile · `mag` Maggio · `giu` Giugno · `lug` Luglio · `ago` Agosto · `set` Settembre · `ott` Ottobre · `boh` Non lo so ancora · tendina "Altri periodi" con `nov` `dic` `gen` `feb` `mar` e le feste `natale` `capodanno` `pasqua` |
 | 3 | `cosa` | Cosa non deve mancare? | fino a due | `bassa` Acqua bassa e sabbia · `tuffi` Scogli, tuffi e maschera · `quiete` Silenzio e poca gente · `sera` La sera si esce · `cucina` Mangiare bene · `risparmio` Spendere il giusto · `cultura` Paesi, barocco e cene fuori |
 | 4 | `tratt` | E a tavola come ti organizzi? | una sola | `mp` Mezza pensione · `pc` Pensione completa · `bb` Solo colazione · `casa` Casa o appartamento · `any` Decido dopo |
 | | `glutine`, `vegano` | interruttori | sì/no | non cambiano il punteggio: finiscono nella nota della richiesta |
@@ -83,9 +83,15 @@ Contro sempre presente: "In spiaggia non ci arrivi a piedi: sono N minuti di mac
 
 ### 3.4 Quando
 
-Con un mese scelto, `f` = folla di quel mese. Penalità = (f − 1) × peso, con peso 10 se ha scelto `quiete`, `piccoli` o `coppia`, 5 altrimenti.
-`f = 1`: +8 e "A [mese] si respira: stessa acqua, metà della gente." · `f = 3` ad agosto: contro "Ad agosto qui ci sono tutti, e si vede. Se puoi, vieni a giugno o a settembre."
+Tre fasce di periodo.
+
+- **Giugno, luglio, agosto, settembre** (la folla è misurata in `marine.json`): `f` = folla di quel mese. Penalità = (f − 1) × peso, con peso 10 se ha scelto `quiete`, `piccoli` o `coppia`, 5 altrimenti. `f = 1`: +8 e "A [mese] si respira: stessa acqua, metà della gente." · `f = 3` ad agosto: contro "Ad agosto qui ci sono tutti, e si vede. Se puoi, vieni a giugno o a settembre."
+- **Aprile, maggio, ottobre** (spalla): `f = 1` per tutte, quindi nessuna penalità. +8 e "A [mese] si respira: spiagge mezze vuote e prezzi di bassa stagione." Per le marine, ad aprile il contro "il mare si guarda più che farci il bagno: l'acqua è ancora fredda e i lidi chiusi", a ottobre "i lidi stanno chiudendo: spiaggia libera e asciugamano tuo". `cultura ≥ 2`: +6 silenzioso.
+- **Novembre–marzo, Natale, Capodanno, Pasqua** (tendina "Altri periodi"): niente conto della folla. Le marine perdono 12 (6 a Pasqua) con il contro "la marina è mezza chiusa: lidi e molti ristoranti riaprono a primavera" (a Pasqua: "i lidi non sono ancora aperti: il mare si guarda dalla scogliera"). `cultura ≥ 2`: +12 e un perché sul periodo (luminarie e presepi a Natale e Capodanno, i riti della Settimana Santa a Pasqua, "D'inverno il Salento vive nei paesi" negli altri mesi); `cultura = 1`: +4. Con `quiete` +4.
+
 Con `boh`: niente penalità; per le marine con un mese tranquillo compare "Il mese giusto è [giugno o settembre]: stessa acqua, metà della gente, prezzi più bassi."
+
+La striscia della folla nella scheda del risultato mostra sempre i quattro mesi misurati; con un periodo fuori da quei quattro nessun mese è evidenziato.
 
 ### 3.5 Cosa non deve mancare
 
