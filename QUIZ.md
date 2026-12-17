@@ -125,7 +125,8 @@ Il `contro` della destinazione entra sempre nell'elenco dei contro. I "perché p
 - Scheda della prima: costa, tipo (per paesi e città: "paese, mare a N min"), comune, affinità, due "perché per te", il primo contro, il consiglio di chi ci vive, la folla dei quattro mesi con il mese scelto evidenziato, il vento (per l'entroterra: "scegli la costa in base al vento").
 - Le altre due chiuse in una riga ("Oppure: ..."); cliccandole si apre la loro scheda. Evento `quiz_marina_select`.
 - Sotto, "Dove dormire a [nome]": le strutture della destinazione filtrate per trattamento, bimbi e cane, ordinate per priorità commerciale (Top, poi conversione). Se ne restano meno di due, si aggiungono quelle delle `vicine` nell'ordine indicato, poi quelle della stessa costa, fino a quattro.
-- Pulsante "Chiedi a tutte le strutture di [nome]" verso `salento/[id]/?richiesta=1`, con le risposte già nella nota della richiesta.
+- Pulsante "Chiedi alle N strutture adatte a te" verso `salento/[id]/?richiesta=1`, dove N è il numero delle strutture dell'elenco filtrato (trattamento, bimbi piccoli, cane, con la riserva delle vicine); sotto, i primi quattro nomi. Con una sola: "Chiedi a [nome]". Con zero: "Chiedi alle strutture di [nome] e dintorni" e la richiesta va a tutte.
+- Il click salva in `sessionStorage.richiesta` persone, nota, i filtri (`trattamento`, `chi`, `cane`, `periodo`) e l'elenco dei destinatari (id, nome, marina). La pagina destinazione apre il modulo di zona con i destinatari spuntabili uno per uno ("La richiesta va a N strutture"), il pulsante "Invia a N strutture", i filtri in campi nascosti `quiz_*` e, con il trattamento `casa`, la scelta "Case vacanza e ville" già fatta. Zero spunte: errore e il pulsante "Allarga a tutte le strutture di [nome] e dintorni", che toglie il filtro. Il backend deve inviare solo ai `destinatari` ricevuti; senza il campo, a tutte le partner della zona.
 
 ## 6. Eventi
 

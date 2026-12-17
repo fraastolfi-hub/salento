@@ -1279,11 +1279,15 @@ function renderStruttureRisultato(){
   let h = `<h3>Dove dormire a ${x.m.nome}</h3><p class="note">${cond ? "Filtrate per te: " + cond + ". " : ""}${r.vicine ? "Lì ne abbiamo poche così. Aggiungiamo quelle a pochi minuti di macchina." : ""}</p><div class="sgrid">`;
   h += r.lista.length ? r.lista.map(s => cardStruttura(s, true)).join("") : `<div class="empty">Qui non c'è niente che fa per te. Cambiamo rotta? Prova un altro trattamento, oppure scrivici: te la cerchiamo noi.</div>`;
   h += `</div>`;
-  const cta = `<div class="r-chiedi"><a class="btn btn-red btn-big" id="rChiedi" target="_top" href="salento/${PAGINA_MARINA[x.m.id] || x.m.id}/?richiesta=1">Chiedi a tutte le strutture di ${x.m.nome}</a><span>Una richiesta sola, con le tue risposte già dentro. Gratis e senza impegno.</span></div>`;
+  const n = r.lista.length, nomi = r.lista.map(s => s.nome);
+  const elenco = n ? nomi.slice(0,4).join(", ") + (n > 4 ? ` e altre ${n-4}` : "") : "";
+  const testo = n===0 ? `Chiedi alle strutture di ${x.m.nome} e dintorni` : n===1 ? `Chiedi a ${nomi[0]}` : `Chiedi alle ${n} strutture adatte a te`;
+  const sotto = n===0 ? "Nessuna corrisponde ai tuoi filtri: la richiesta va a tutte, con le tue risposte scritte dentro." : `Una richiesta sola, solo a ${n===1 ? "questa" : "queste"}: ${elenco}. Puoi toglierne qualcuna prima di inviare. Gratis e senza impegno.`;
+  const cta = `<div class="r-chiedi"><a class="btn btn-red btn-big" id="rChiedi" target="_top" href="salento/${PAGINA_MARINA[x.m.id] || x.m.id}/?richiesta=1">${testo}</a><span>${sotto}</span></div>`;
   document.getElementById("rStr").innerHTML = cta + h;
   document.getElementById("rChiedi").addEventListener("click", () => {
-    salvaContesto();
-    track("quiz_richiesta", {marina:x.m.id});
+    salvaContesto({marina:x.m.id, nome:x.m.nome, lista:r.lista, vicine:r.vicine});
+    track("quiz_richiesta", {marina:x.m.id, destinatari:n});
   });
   bindRichiesta(document.getElementById("rStr"));
 }
@@ -1315,12 +1319,15 @@ function bindRichiesta(scope){
 }
 
 /* quello che ci hai detto nel quiz arriva nel form della scheda */
-function salvaContesto(){
+function salvaContesto(dest){
   const a = stato.risposte;
   if(!a.chi) return;
   const ad = {solo:1, coppia:2, amici:4, piccoli:2, ragazzi:2}[a.chi] || 2, bi = {piccoli:"1", ragazzi:"2"}[a.chi] || "Nessuno";
   const nota = [DOMANDE[0].opzioni.find(o => o.v===a.chi).l, a.cane ? "con il cane" : "", a.quando && a.quando!=="boh" ? (/^[aeiou]/i.test(MESI[a.quando]) ? "ad " : "a ") + MESI[a.quando] : "", a.tratt && a.tratt!=="any" ? TRATT[a.tratt] : ""].filter(Boolean).join(", ");
-  try { sessionStorage.setItem("richiesta", JSON.stringify({adulti:String(ad), bambini:bi, nota:"Dal quiz: " + nota + "."})); } catch(e){}
+  const ctx = {adulti:String(ad), bambini:bi, nota:"Dal quiz: " + nota + ".",
+    filtri:{trattamento:a.tratt && a.tratt!=="any" ? a.tratt : "", chi:a.chi, cane:!!a.cane, periodo:a.quando || ""}};
+  if(dest){ ctx.marina = dest.marina; ctx.marinaNome = dest.nome; ctx.vicine = !!dest.vicine; ctx.strutture = dest.lista.map(s => ({id:s.id, nome:s.nome, marina:s.marina})); }
+  try { sessionStorage.setItem("richiesta", JSON.stringify(ctx)); } catch(e){}
 }
 
 /* ---------- HOME: GRIGLIA STRUTTURE + RICERCA ---------- */

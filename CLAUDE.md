@@ -66,6 +66,7 @@ La specifica completa è in `QUIZ.md` (domande, profili, pesi, esclusioni, affin
 - I valori dei profili sono dedotti dai testi delle pagine e vanno verificati da chi conosce i posti.
 - Il risultato apre una destinazione con affinità, due "perché per te", un contro, il consiglio di chi ci vive, la folla per mese e il vento. Le altre due stanno chiuse in una riga. Sotto compaiono subito le strutture filtrate; se nella destinazione ce ne sono meno di due, si aggiungono quelle delle `vicine`.
 - La richiesta di preventivo ha due passi: date e persone, poi nome e contatto (email o WhatsApp). Trattamento e note, precompilati dal quiz, stanno sotto "Aggiungi una nota". Porta in campi nascosti UTM, gclid e fbclid.
+- La richiesta "a tutte" dopo il quiz va solo alle strutture dell'elenco filtrato: il pulsante dice quante sono e quali, il modulo di zona della destinazione le mostra spuntabili (`destinatari` in `pagine.js`, contesto in `sessionStorage.richiesta`) e invia i filtri del quiz come campi `quiz_*`. Dettagli in QUIZ.md.
 - Gli eventi vanno nel `dataLayer`: `quiz_step`, `quiz_complete`, `quiz_marina_select`, `search`, `occasione_click`, `marina_click`, `preventivo_open`, `preventivo_step2`, `preventivo_submit`, `zona_click`, `menu_click`, `filtro_click`, `ordina_click` e `pagina_click` negli elenchi.
 
 ## Da fare

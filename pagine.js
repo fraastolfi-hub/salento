@@ -325,7 +325,7 @@
       $("doneMsg").textContent = form.dataset.fatto ? form.dataset.fatto : richiesta
         ? form.dataset.nome + " ti risponde con prezzo e disponibilità. Chiedere a due non costa niente. Statte bonu."
         : form.dataset.nome + " " + msg + " Da quel momento la camera è tua per 48 ore, senza pagare nulla. Statte bonu.";
-      track("preventivo_submit", {struttura:struttura, trattamento:val("trattamento"), canale:ch, anche_simili:!!($("anche") && $("anche").checked)});
+      track("preventivo_submit", {struttura:struttura, trattamento:val("trattamento"), canale:ch, anche_simili:!!($("anche") && $("anche").checked), destinatari:form.dataset.destinatari ? form.querySelectorAll('input[name="destinatari"]:checked').length : null, filtro_quiz:!!form.dataset.destinatari});
       /* qui: invio al gestionale dell'hotel */
       $("campi").hidden = true; $("fatto").hidden = false;
       $("fatto").focus();
@@ -469,6 +469,51 @@
       if(ad && v.adulti) ad.value = v.adulti;
       if(bi && v.bambini) bi.value = v.bambini;
       if(no && v.nota) no.value = v.nota;
+    }
+    /* dal quiz: la richiesta va solo alle strutture che passano il filtro, spuntabili una per una */
+    const qui = (location.pathname.match(/\/salento\/([^\/]+)\//) || [])[1];
+    const $ = id => document.getElementById(id), s1 = $("step1"), richiesta = form.dataset.modo === "richiesta";
+    if(richiesta && v && v.strutture && v.marina === qui && s1 && $("sendBtn")){
+      const f = v.filtri || {};
+      const testa = form.querySelector(".modulo-testa p");
+      const radioCasa = form.querySelector('input[name="trattamento"][value="Casa vacanza"]');
+      if(radioCasa && f.trattamento === "casa") radioCasa.checked = true;
+      ["trattamento","chi","periodo"].forEach(k => { const i = document.createElement("input"); i.type = "hidden"; i.name = "quiz_" + k; i.value = f[k] || ""; form.appendChild(i); });
+      const cane = document.createElement("input"); cane.type = "hidden"; cane.name = "quiz_cane"; cane.value = f.cane ? "1" : ""; form.appendChild(cane);
+      const n = v.strutture.length;
+      const blocco = document.createElement("div");
+      blocco.className = "fld destinatari";
+      blocco.id = "f-dest";
+      if(n){
+        blocco.innerHTML = '<fieldset><legend>La richiesta va a <b id="destN">' + n + '</b> ' + (n === 1 ? "struttura" : "strutture") + ', quelle adatte alle tue risposte</legend>' +
+          (v.vicine ? '<p class="dest-nota">A ' + v.marinaNome + ' ne abbiamo poche così: ci sono anche quelle a pochi minuti di macchina.</p>' : '') +
+          '<div class="dest-lista">' + v.strutture.map(s => '<label class="spunta"><input type="checkbox" name="destinatari" value="' + s.id + '" checked><span>' + s.nome + '</span></label>').join("") + '</div>' +
+          '<p class="err" id="dest-err">Scegli almeno una struttura, oppure allarga a tutta la zona.</p>' +
+          '<button type="button" class="indietro" id="destTutte">Allarga a tutte le strutture di ' + v.marinaNome + ' e dintorni</button></fieldset>';
+        if(testa) testa.textContent = "Scrivi una volta sola: la richiesta arriva solo alle " + n + " strutture adatte alle tue risposte. Puoi toglierne qualcuna.";
+      } else {
+        blocco.innerHTML = '<p class="dest-nota">Nessuna struttura di ' + v.marinaNome + ' corrisponde ai tuoi filtri: la richiesta va a tutte, con le tue risposte scritte dentro.</p>';
+      }
+      const dove = form.querySelector("#step1 fieldset");
+      (dove ? dove.closest(".fld") : $("toStep2")).insertAdjacentElement(dove ? "afterend" : "beforebegin", blocco);
+      const scelte = () => form.querySelectorAll('input[name="destinatari"]:checked').length;
+      const aggiorna = () => {
+        const k = scelte();
+        if($("destN")) $("destN").textContent = k;
+        $("sendBtn").textContent = v.strutture.length ? (k === 1 ? "Invia a 1 struttura" : "Invia a " + k + " strutture") : "Invia a tutte le strutture";
+        blocco.classList.toggle("bad", v.strutture.length > 0 && k === 0);
+      };
+      blocco.addEventListener("change", aggiorna);
+      aggiorna();
+      const tutte = $("destTutte");
+      if(tutte) tutte.addEventListener("click", () => { blocco.remove(); v.strutture = []; aggiorna(); if(testa) testa.textContent = "Scrivi una volta sola: la richiesta arriva alle strutture indipendenti di " + v.marinaNome + " e dintorni."; track("richiesta_allarga", {marina:qui}); });
+      form.dataset.destinatari = "1";
+      form.addEventListener("submit", e => {
+        if(!s1.hidden) return;
+        if(v.strutture.length && scelte() === 0){ e.stopImmediatePropagation(); blocco.classList.add("bad"); blocco.querySelector("input").focus(); return; }
+        const nomi = v.strutture.filter(s => form.querySelector('input[name="destinatari"][value="' + s.id + '"]:checked')).map(s => s.nome);
+        form.dataset.fatto = nomi.length ? "La tua richiesta è arrivata a " + (nomi.length === 1 ? nomi[0] : nomi.length + " strutture: " + nomi.join(", ")) + ". Ti rispondono loro, con prezzo e disponibilità. Statte bonu." : form.dataset.fatto;
+      }, true);
     }
   }
 
