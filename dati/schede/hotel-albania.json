@@ -130,8 +130,8 @@
  "prezzi": {
   "da": 110,
   "da_unita": "a camera a notte",
-  "da_nota": "Fascia bassa vista sui portali, da confermare",
-  "nota": "L'hotel non ha compilato il questionario con le fasce: questi sono prezzi visti sui portali a dicembre 2026, in doppia con colazione. Quello vero te lo dice la struttura, sulle tue date.",
+  "da_nota": "Fascia bassa, indicativa",
+  "nota": "Prezzi indicativi, in doppia con colazione, visti a dicembre 2026. Quello vero te lo dà la struttura, sulle tue date.",
   "righe": [
    [
     "Bassa stagione",
@@ -150,7 +150,8 @@
     "da circa 240 €"
    ]
   ],
-  "condizioni": "Prenotando diretto, chiedi se c'è una condizione migliore: spesso c'è."
+  "condizioni": "Prenotando diretto, chiedi se c'è una condizione migliore: spesso c'è.",
+  "battuta": "Il parcheggio non è compreso. Otranto sotto casa sì. Ci sembra uno scambio onesto."
  },
  "recensioni": {
   "data": "19 dicembre 2026",

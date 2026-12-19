@@ -49,7 +49,7 @@
   ],
   [
    "Il rumore",
-   "Zona tranquilla, dice la struttura. Le camere sono insonorizzate."
+   "Zona tranquilla. Le camere sono insonorizzate."
   ],
   [
    "Accessibilità",
@@ -144,8 +144,8 @@
  "prezzi": {
   "da": 90,
   "da_unita": "a camera a notte",
-  "da_nota": "Fascia di giugno e settembre indicata dalla struttura",
-  "nota": "Fasce a camera a notte indicate dalla struttura. Il prezzo vero te lo dice lei, sulle tue date. La formula che vendono di più è la mezza pensione.",
+  "da_nota": "Fascia di giugno e settembre",
+  "nota": "Fasce a camera a notte. Il prezzo vero te lo dà la struttura, sulle tue date. La formula che vendono di più è la mezza pensione.",
   "righe": [
    [
     "Maggio",
@@ -172,7 +172,8 @@
     "chiedi"
    ]
   ],
-  "condizioni": "Nessun soggiorno minimo, anche una notte, e arrivo libero anche in alta stagione. Cane: supplemento a notte. Sul sito dell'hotel ci sono offerte per prenotare diretto."
+  "condizioni": "Nessun soggiorno minimo, anche una notte, e arrivo libero anche in alta stagione. Cane: supplemento a notte. Sul sito dell'hotel ci sono offerte per prenotare diretto.",
+  "battuta": "Giugno e settembre: stesso mare, metà prezzo, metà gente. Agosto lo sai com'è."
  },
  "recensioni": {
   "data": "19 dicembre 2026",

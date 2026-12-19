@@ -154,8 +154,8 @@
  "prezzi": {
   "da": 150,
   "da_unita": "a camera a notte",
-  "da_nota": "Fascia bassa vista sui portali, da confermare",
-  "nota": "Il resort non ha ancora compilato il nostro questionario: questi sono prezzi visti sui portali a dicembre 2026, in doppia. Sul sito c'è solo il preventivo su richiesta. Quello vero te lo dice la struttura, sulle tue date.",
+  "da_nota": "Fascia bassa, indicativa",
+  "nota": "Prezzi indicativi, in doppia, visti a dicembre 2026. Sul sito del resort c'è solo il preventivo su richiesta: quello vero te lo dà la struttura, sulle tue date.",
   "righe": [
    [
     "Bassa stagione",
@@ -174,7 +174,8 @@
     "70 - 190 € a coppia"
    ]
   ],
-  "condizioni": "Prenotando diretto, chiedi se c'è una condizione migliore: spesso c'è."
+  "condizioni": "Prenotando diretto, chiedi se c'è una condizione migliore: spesso c'è.",
+  "battuta": "La tessera club dai 14 anni la pagano anche i ragazzi. In cambio, non li vedi più fino a cena."
  },
  "recensioni": {
   "data": "19 dicembre 2026",

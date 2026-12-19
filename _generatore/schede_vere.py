@@ -1,3 +1,4 @@
+import re
 """Schede hotel dai dati veri (questionario + sito ufficiale + recensioni).
 
 Legge dati/schede/<slug>.json e scrive hotel/<slug>/index.html con lo stesso guscio
@@ -94,6 +95,76 @@ def voto(r, k, scala):
         q = 0
     return f'<div class="h-voto"><span class="h-logo">{LOGHI[k]}</span><div><span class="h-marca">{NOMI[k]}</span><b>{e(v["voto"])}<small>/{scala}</small></b><i class="h-barra" aria-hidden="true"><i style="width:{q:.0f}%"></i></i>{n}</div></div>'
 
+VICINI = {
+    "hotel-alba": ["le-dune-suite-hotel", "tenuta-doxi", "casale-donna-rosa"],
+    "le-dune-suite-hotel": ["hotel-alba", "tenuta-doxi", "casale-donna-rosa"],
+    "hotel-albania": ["livantea", "borgo-primizia", "hotel-alba-chiara"],
+    "livantea": ["hotel-albania", "borgo-primizia", "hotel-alba-chiara"],
+    "la-casarana": ["marini-hotel-bb", "hotel-picchio", "scirocco-boutique-eco-hotel"],
+}
+
+def scheda_vicina(sl):
+    """Card di una struttura gia' in sito, letta dalla sua pagina: nome, luogo, prima foto, stelle, claim."""
+    pg = B + f"hotel/{sl}/index.html"
+    if not os.path.exists(pg):
+        return ""
+    h = open(pg, encoding="utf-8").read()
+    m = re.search(r'<h1>(.*?)<', h); nm = m.group(1).strip() if m else sl
+    m = re.search(r'aria-label="(\d) stelle"', h); st = int(m.group(1)) if m else 0
+    m = re.search(r'class="dove">(.*?)</p>', h); dv = re.sub(r"\s*\u00b7.*$", "", m.group(1)) if m else ""
+    m = re.search(r'<figure class="ph"><img src="([^"]+)"', h); im = m.group(1) if m else ""
+    if im and not im.startswith("http"):
+        im = f"../{sl}/{im}"
+    m = re.search(r'class="h-claim">(.*?)</p>', h); cl = m.group(1) if m else ""
+    top = '<span class="top">Struttura Top</span>' if 'Struttura Top' in h else ""
+    stl = f'<small><span aria-hidden="true">{"\u2605" * st}</span><span class="sr">{st} stelle</span></small>' if st else ""
+    return (f'<article class="scard"><a class="ph" href="../{sl}/" tabindex="-1" aria-hidden="true"><img src="{im}" alt="" loading="lazy">{top}</a>'
+            f'<div class="sbody"><span class="loc">{dv}</span><h3 class="nome"><a href="../{sl}/">{nm}</a>{stl}</h3>'
+            f'{f"<p class=\"perche-c\">{cl}</p>" if cl else ""}'
+            f'<div class="sfoot"><a class="btn btn-navy btn-sm" href="../{sl}/">Vedi la scheda</a></div></div></article>')
+
+MESI_RE = re.compile(r"^(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|bassa stagione|alta stagione)$", re.I)
+AB3 = {"gennaio": "Gen", "febbraio": "Feb", "marzo": "Mar", "aprile": "Apr", "maggio": "Mag", "giugno": "Giu", "luglio": "Lug", "agosto": "Ago", "settembre": "Set", "ottobre": "Ott", "novembre": "Nov", "dicembre": "Dic", "bassa stagione": "Bassa", "alta stagione": "Alta"}
+
+def _num(s):
+    n = [int(x) for x in re.findall(r"\d+", s.replace(".", ""))]
+    low = s.lower()
+    if not n:
+        return None
+    if "oltre" in low or low.startswith("da "):
+        return (n[0], None)
+    return (n[0], n[-1] if len(n) > 1 else n[0])
+
+def fasce(pr):
+    """Grafico a colonne delle fasce per mese; il resto (spiaggia, tessera, pacchetti) in etichette sotto."""
+    mesi, altre = [], []
+    for a, b in pr["righe"]:
+        (mesi if MESI_RE.match(a.strip()) else altre).append((a, b))
+    if not mesi:
+        return f'<div class="listino"><dl>{"".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in pr["righe"])}</dl></div>'
+    vals = [_num(b) for _, b in mesi]
+    top = max([v[1] or v[0] for v in vals if v] + [1])
+    mx = top * 1.25 if any(v and v[1] is None for v in vals) else top * 1.1
+    cols = []
+    for (a, b), v in zip(mesi, vals):
+        lab = AB3.get(a.strip().lower(), a[:3])
+        if not v:
+            cols.append(f'<div class="h-fascia vuota"><i><b>?</b></i><span class="v">{e(b)}</span><span class="m">{lab}</span></div>')
+            continue
+        lo, hi = v
+        aperta = hi is None
+        hi = hi if hi is not None else mx
+        txt = f"{lo}+ €" if aperta else (f"{lo} €" if lo == hi else f"{lo}-{hi} €")
+        cols.append(f'<div class="h-fascia{" aperta" if aperta else ""}" style="--lo:{lo/mx*100:.1f}%;--h:{max((hi-lo)/mx*100,7):.1f}%"><i><b></b></i><span class="v">{txt}</span><span class="m">{lab}</span></div>')
+    chips = f'<ul class="h-extra">{"".join(f"<li><b>{e(a)}</b> {e(b)}</li>" for a, b in altre)}</ul>' if altre else ""
+    return f'<div class="h-fasce" role="img" aria-label="Fasce di prezzo per mese: {e("; ".join(f"{a} {b}" for a, b in mesi))}">{"".join(cols)}</div>{chips}'
+
+def fatto(a, b):
+    """Voce di 'spiaggia e parcheggio': la prima frase e' la risposta, in evidenza; il resto e' il dettaglio."""
+    parti = re.split(r"(?<=[.!?])\s+", b.strip(), maxsplit=1)
+    testa = parti[0]; coda = parti[1] if len(parti) > 1 else ""
+    return f'<div><dt>{e(a)}</dt><dd><b>{e(testa)}</b>{f"<span>{e(coda)}</span>" if coda else ""}</dd></div>'
+
 def genera(d):
     nome = d["nome"]; slug = d["slug"]
     R = "../../"
@@ -124,15 +195,15 @@ def genera(d):
     if st:
         tile.append(f'<div><span class="h-marca">Stagione</span><b class="piccolo">{e(st[0])}</b><em>{e(st[1])}</em></div>')
     if d.get("risposta"):
-        tile.append(f'<div><span class="h-marca">Ti rispondono</span><b class="piccolo">{e(d["risposta"])}</b><em>dice la struttura</em></div>')
+        tile.append(f'<div><span class="h-marca">Ti rispondono</span><b class="piccolo">{e(d["risposta"])}</b><em>tempo medio di risposta</em></div>')
     motivi = d.get("tre_motivi") or []
-    forza = f'<div class="h-forza"><div class="h-numeri">{"".join(tile[:4])}</div>{f"<blockquote>{e(' · '.join(motivi))}</blockquote>" if motivi else ""}{ONDA}</div>' if tile else ""
+    forza = f'<div class="h-forza"><div class="h-numeri">{"".join(tile[:4])}</div>{f'<div class="h-motivi"><span>Perché sceglierlo</span><ol>{"".join(f"<li>{e(m)}</li>" for m in motivi)}</ol></div>' if motivi else ""}{ONDA}</div>' if tile else ""
     # com'è
-    cons = f'<aside class="zc" aria-label="Il consiglio di Salento.it"><img src="{R}images/sole.svg" alt="" width="52" height="52" loading="lazy"><div><b>Il consiglio di Salento.it</b>{e(d["consiglio"])}</div></aside>' if d.get("consiglio") else ""
+    cons = f'<aside class="zc" aria-label="Il consiglio di chi ci vive"><img src="{R}images/sole.svg" alt="" width="52" height="52" loading="lazy"><div><b>Il consiglio di chi ci vive</b>{e(d["consiglio"])}</div></aside>' if d.get("consiglio") else ""
     come = f'<section class="h-sez"><div class="shead"><div><h2>Com\'è {e(nome)}</h2></div></div><div class="testo-h">{ps(d.get("descrizione"))}</div>{cons}</section>'
     # spiaggia e parcheggio: le due cose che chiedono prima di prenotare
     fatti = d.get("fatti") or []
-    fatti_b = f'<section class="h-sez" id="spiaggia"><div class="shead"><div><h2>{e(d.get("fatti_titolo") or "Spiaggia, parcheggio e le altre cose che chiedono tutti")}</h2><p>Risposte della struttura, non nostre.</p></div></div><dl class="h-fatti">{"".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in fatti)}</dl></section>' if fatti else ""
+    fatti_b = f'<section class="h-sez" id="spiaggia"><div class="shead"><div><h2>{e(d.get("fatti_titolo") or "Spiaggia, parcheggio e le altre cose che chiedono tutti")}</h2><p>Le risposte brevi. Il resto lo chiedi nella richiesta.</p></div></div><dl class="h-fatti">{"".join(fatto(a, b) for a, b in fatti)}</dl></section>' if fatti else ""
     # camere
     carte = ""
     for i, c in enumerate(camere):
@@ -154,7 +225,9 @@ def genera(d):
     pr = d.get("prezzi") or {}
     lis = ""
     if pr.get("righe"):
-        lis = f'<section class="h-sez" id="prezzi"><div class="shead"><div><h2>Quanto costa, più o meno</h2><p>{e(pr.get("nota") or "Fasce indicate dalla struttura. Il prezzo vero te lo dice lei, sulle tue date.")}</p></div></div><div class="listino"><dl>{"".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in pr["righe"])}</dl>{f"<p class=h-prezzi-nota>{e(pr['condizioni'])}</p>" if pr.get("condizioni") else ""}</div></section>'
+        batt = f'<p class="h-battuta">{e(pr["battuta"])}</p>' if pr.get("battuta") else ""
+        cond = f'<p class="h-prezzi-nota">{e(pr["condizioni"])}</p>' if pr.get("condizioni") else ""
+        lis = f'<section class="h-sez" id="prezzi"><div class="shead"><div><h2>Quanto costa, più o meno</h2><p>{e(pr.get("nota") or "Fasce a camera a notte. Il prezzo vero te lo dà la struttura, sulle tue date.")}</p></div></div>{fasce(pr)}{batt}{cond}</section>'
     # recensioni
     rc = d.get("recensioni") or {}
     rec_b = ""
@@ -168,7 +241,7 @@ def genera(d):
     <div class="pc"><div class="si" style="background:var(--white)"><h3>Tornano sempre su</h3><ul class="h-temi">{pos}</ul></div><div class="h-prima"><h3>Da sapere prima</h3><ul class="h-sapere">{sap or "<li>Niente di particolare: te lo diremmo.</li>"}</ul></div></div></section>'''
     # per chi
     pc = d.get("per_chi") or {}
-    pc_b = f'<section class="h-sez"><div class="shead"><div><h2>Per chi è, e per chi no</h2><p>Lo dice la struttura stessa. Meglio dirselo subito.</p></div></div><div class="pc"><div class="si" style="background:var(--white)"><h3>È il posto giusto per</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in pc.get("si", []))}</ul></div><div class="no"><h3>Meglio altrove se</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in pc.get("no", []))}</ul></div></div></section>' if pc else ""
+    pc_b = f'<section class="h-sez"><div class="shead"><div><h2>Per chi è, e per chi no</h2><p>Meglio dirselo subito.</p></div></div><div class="pc"><div class="si" style="background:var(--white)"><h3>È il posto giusto per</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in pc.get("si", []))}</ul></div><div class="no"><h3>Meglio altrove se</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in pc.get("no", []))}</ul></div></div></section>' if pc else ""
     # dintorni: la cartina della marina (stesso blocco delle pagine destinazione, stesso livello di cartella)
     dint = ""
     pm = B + f"salento/{d['marina']}/index.html"
@@ -185,12 +258,15 @@ def genera(d):
     # faq
     fq = d.get("faq") or []
     faq_b = f'<section class="h-sez"><div class="shead"><div><h2>Le domande che ci fanno</h2></div></div><div class="faq">{"".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in fq)}</div></section>' if fq else ""
-    # trasparenza
-    fonti = d.get("fonti") or []
-    conf = d.get("da_confermare") or []
+    # altre strutture vicine (chiusura con un passo avanti, al posto delle fonti)
+    vic = []
+    for sl in VICINI.get(d["slug"], []):
+        c = scheda_vicina(sl)
+        if c:
+            vic.append(c)
     tras = ""
-    if fonti or conf:
-        tras = f'<section class="h-sez h-fonti"><div class="shead"><div><h2>Da dove vengono queste informazioni</h2></div></div><p>{e(d.get("fonti_testo") or "Dal questionario compilato dalla struttura, dal suo sito e dalle recensioni pubbliche. Non ci abbiamo dormito: te lo diciamo.")}</p>{f"<p><b>Da confermare con la struttura:</b> {e('; '.join(conf))}.</p>" if conf else ""}</section>'
+    if vic:
+        tras = f'<section class="h-sez" id="vicini"><div class="shead"><div><h2>Altre strutture vicine</h2><p>Se questa non ti convince, queste stanno a un giro di macchina. Prima la stessa marina, poi la stessa costa.</p></div></div><div class="griglia g3">{"".join(vic)}</div><p class="h-vicini-nota">Non sai quale scegliere? <a href="{R}index.html#quiz">Dicci chi viene</a>: scrivi una volta sola e ti risponde chi ti ospita, non un call center.</p></section>'
     # prezzo in card
     da = pr.get("da")
     prezzo_html = f'<div class="h-prezzo"><p><span>Da</span> <b>€ {da}</b> <span>{e(pr.get("da_unita") or "a camera a notte")}</span></p><small>{e(pr.get("da_nota") or "")}</small></div>' if da else '<div class="h-prezzo"><p><b>Chiedi il prezzo</b></p></div>'
@@ -230,13 +306,28 @@ def genera(d):
 </aside>
 </div>
 <div class="barra" id="barra"><span>{barra}</span><a class="btn btn-red btn-sm" href="#preventivo">Chiedi</a></div>
+<script>
+(function(){{
+  var c=document.getElementById("preventivo"),f=document.getElementById("quote");
+  if(!c||!f||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  var fermo=false,n=0;
+  function stop(){{fermo=true;c.classList.remove("h-richiama");}}
+  f.addEventListener("focusin",stop);f.addEventListener("input",stop);f.addEventListener("change",stop);
+  function batti(){{
+    if(fermo||n>=6||document.hidden)return;
+    var r=c.getBoundingClientRect();
+    if(r.bottom>0&&r.top<innerHeight){{n++;c.classList.add("h-richiama");setTimeout(function(){{c.classList.remove("h-richiama");}},1500);}}
+  }}
+  setTimeout(function(){{batti();setInterval(batti,14000);}},9000);
+}})();
+</script>
 '''
     g = open(GUSCIO, encoding="utf-8").read()
     testa = g[:g.index('<main id="contenuto">') + len('<main id="contenuto">\n')]
     coda = g[g.index("\n</main>"):]
     testa = re.sub(r"<title>.*?</title>", f"<title>{e(nome)} · Salento.it</title>", testa)
     testa = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{e(d.get("lead") or nome)}">', testa)
-    testa = testa.replace("pagine.css?v=20261107l", "pagine.css?v=20261219c")
+    testa = testa.replace("pagine.css?v=20261107l", "pagine.css?v=20261219i")
     # il menu nel guscio è già giusto; i link del percorso dentro al menu restano relativi a hotel/<slug>/
     out = B + f"hotel/{slug}/index.html"
     os.makedirs(os.path.dirname(out), exist_ok=True)

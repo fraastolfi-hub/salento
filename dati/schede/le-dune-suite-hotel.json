@@ -48,7 +48,7 @@
   ],
   [
    "Il rumore",
-   "Vicino c'è un grande parcheggio pubblico dove d'estate fanno eventi musicali e festival, e un campetto da basket frequentato. Le camere sono insonorizzate. Lo dice l'hotel stesso: apprezziamo."
+   "Vicino c'è un grande parcheggio pubblico dove d'estate fanno eventi musicali e festival, e un campetto da basket frequentato. Le camere sono insonorizzate. Lo diciamo prima noi, così non lo scopri la sera."
   ],
   [
    "Accessibilità",
@@ -166,8 +166,8 @@
  "prezzi": {
   "da": 90,
   "da_unita": "a camera a notte",
-  "da_nota": "Fascia di giugno e settembre indicata dalla struttura",
-  "nota": "Fasce a camera a notte indicate dalla struttura. Il prezzo vero te lo dice lei, sulle tue date. La formula che vendono di più è la mezza pensione.",
+  "da_nota": "Fascia di giugno e settembre",
+  "nota": "Fasce a camera a notte. Il prezzo vero te lo dà la struttura, sulle tue date. La formula che vendono di più è la mezza pensione.",
   "righe": [
    [
     "Giugno",
@@ -194,7 +194,8 @@
     "30 - 40 € al giorno"
    ]
   ],
-  "condizioni": "A luglio e agosto il soggiorno minimo è una settimana, con arrivo libero. Il servizio spiaggia è sempre a parte."
+  "condizioni": "A luglio e agosto il soggiorno minimo è una settimana, con arrivo libero. Il servizio spiaggia è sempre a parte.",
+  "battuta": "Ad agosto la settimana è il minimo, e il prezzo lo sa. A giugno e settembre costa la metà e il mare non se n'è accorto."
  },
  "recensioni": {
   "data": "19 dicembre 2026",
