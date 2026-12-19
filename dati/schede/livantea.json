@@ -14,8 +14,15 @@
  "n_camere": 12,
  "n_camere_nota": "tutte al piano terra",
  "risposta": "In giornata",
- "apertura": {"dal": "2027-05-01", "al": "2027-10-17"},
- "tre_motivi": ["A conduzione familiare", "I comfort di un hotel e la libertà di un appartamento", "Nella natura, ma non lontano dal centro"],
+ "apertura": {
+  "dal": "2027-05-01",
+  "al": "2027-10-17"
+ },
+ "tre_motivi": [
+  "A conduzione familiare",
+  "I comfort di un hotel e la libertà di un appartamento",
+  "Nella natura, ma non lontano dal centro"
+ ],
  "descrizione": [
   "Livantea è un ex frantoio nella campagna di Otranto, trasformato dalla famiglia Tenore, produttori di olio, in dodici alloggi al piano terra. Ogni unità ha l'angolo cottura con lavastoviglie, il patio o il giardino privato con tavolo e sedie, e i teli per la piscina. Al centro c'è una piscina infinity con la cascata cervicale e l'idromassaggio, tra ulivi e agrumeto.",
   "È la formula di chi vuole la casa, ma con qualcuno che la mattina ti prepara la colazione: a buffet, sotto il gazebo a bordo piscina, tutto fatto in casa. Niente ristorante: il bar della piscina fa piatti freddi e light lunch, per la cena c'è Otranto a 2 km, e la cucina in camera.",
@@ -24,95 +31,331 @@
  "consiglio": "Dalla struttura consigliano i tour in barca che partono da Otranto verso nord, la Baia dell'Orte, la cava di bauxite e la litoranea fino a Leuca. Nell'entroterra Corigliano e Galatina. E la degustazione dell'olio di casa, che è il motivo per cui il frantoio c'era.",
  "fatti_titolo": "Mare, parcheggio e le altre cose che chiedono tutti prima di prenotare",
  "fatti": [
-  ["Il mare", "Serve l'auto: 5-10 minuti fino alla spiaggia di Alimini o agli Scaloni, sabbia. Nessuna spiaggia convenzionata: lidi a scelta, si prenota da soli o alla reception."],
-  ["Il parcheggio", "Gratuito, in struttura. Colonnina per le auto elettriche. In piena stagione i posti possono scarseggiare, dice una recensione."],
-  ["Il centro", "Otranto è a circa 2 km: 15-30 minuti a piedi su strada di campagna, meglio in bici o in auto. Senza auto si sta bene solo se non ti dispiace stare fermi."],
-  ["Pulizia e cancellazione", "Pulizia giornaliera compresa. Cancellazione gratuita fino a 20 giorni dall'arrivo: sono le due cose che chiedono più spesso."],
-  ["Il cane", "Solo piccola taglia, con supplemento a notte, negli spazi esterni ma non in zona piscina. Ciotole e cucce fornite."],
-  ["Accessibilità", "Tutto al piano terra, niente scale: una persona in sedia a rotelle può soggiornare."]
+  [
+   "Il mare",
+   "Serve l'auto: 5-10 minuti fino alla spiaggia di Alimini o agli Scaloni, sabbia. Nessuna spiaggia convenzionata: lidi a scelta, si prenota da soli o alla reception."
+  ],
+  [
+   "Il parcheggio",
+   "Gratuito, in struttura. Colonnina per le auto elettriche. In piena stagione i posti possono scarseggiare, dice una recensione."
+  ],
+  [
+   "Il centro",
+   "Otranto è a circa 2 km: 15-30 minuti a piedi su strada di campagna, meglio in bici o in auto. Senza auto si sta bene solo se non ti dispiace stare fermi."
+  ],
+  [
+   "Pulizia e cancellazione",
+   "Pulizia giornaliera compresa. Cancellazione gratuita fino a 20 giorni dall'arrivo: sono le due cose che chiedono più spesso."
+  ],
+  [
+   "Il cane",
+   "Solo piccola taglia, con supplemento a notte, negli spazi esterni ma non in zona piscina. Ciotole e cucce fornite."
+  ],
+  [
+   "Accessibilità",
+   "Tutto al piano terra, niente scale: una persona in sedia a rotelle può soggiornare."
+  ]
  ],
  "camere_intro": "Dodici unità con i nomi delle piante intorno. Tutte al piano terra con patio o giardino arredato, aria condizionata, cassaforte, Wi-Fi, smart TV, doccia king size, biancheria e teli piscina. Quasi tutte con angolo cottura a induzione, lavastoviglie, microonde e macchina del caffè. Al massimo 4 persone; culla a pagamento.",
  "camere": [
-  {"nome": "Monolocale Standard", "mq": 35, "persone": 2, "vista": "spazio verde privato", "testo": "Corbezzolo, Mirto, Ginepro, Acacia, Fico d'India e Carrubo: letto matrimoniale o due singoli, bagno con doccia king size, angolo cottura completo, tavolo e sedie color pastello.", "foto": "foto/7.jpg"},
-  {"nome": "Bilocale panoramico", "mq": 60, "persone": 4, "vista": "giardino privato dalla porta-finestra", "testo": "Nespolo e Melograno: camera separata (in una c'è il baldacchino), sala da pranzo che si apre sul giardino con la vetrata panoramica, cucina in legno naturale a vista, divano letto matrimoniale.", "foto": "foto/5.jpg"},
-  {"nome": "Junior Suite", "mq": 40, "persone": 2, "vista": "vetrata sulla piscina", "testo": "Glicine e Salvia: le uniche senza angolo cottura, con bollitore e minibar. Ampie, con l'area living e la grande vetrata sulla piscina, più lo spazio esterno privato.", "foto": "foto/6.jpg"},
-  {"nome": "Comfort e Deluxe", "mq": 47, "persone": 4, "vista": "terrazzo o patio sulla campagna", "testo": "Lavanda, 47 mq con il terrazzo privato e la chaise longue; Ginestra, 57 mq con la cabina armadio e la cucina nell'ex sala di imbottigliamento dell'olio.", "foto": "foto/3.jpg"}
+  {
+   "nome": "Monolocale Standard",
+   "mq": 35,
+   "persone": 2,
+   "vista": "spazio verde privato",
+   "testo": "Corbezzolo, Mirto, Ginepro, Acacia, Fico d'India e Carrubo: letto matrimoniale o due singoli, bagno con doccia king size, angolo cottura completo, tavolo e sedie color pastello.",
+   "foto": "foto/7.jpg"
+  },
+  {
+   "nome": "Bilocale panoramico",
+   "mq": 60,
+   "persone": 4,
+   "vista": "giardino privato dalla porta-finestra",
+   "testo": "Nespolo e Melograno: camera separata (in una c'è il baldacchino), sala da pranzo che si apre sul giardino con la vetrata panoramica, cucina in legno naturale a vista, divano letto matrimoniale.",
+   "foto": "foto/5.jpg"
+  },
+  {
+   "nome": "Junior Suite",
+   "mq": 40,
+   "persone": 2,
+   "vista": "vetrata sulla piscina",
+   "testo": "Glicine e Salvia: le uniche senza angolo cottura, con bollitore e minibar. Ampie, con l'area living e la grande vetrata sulla piscina, più lo spazio esterno privato.",
+   "foto": "foto/6.jpg"
+  },
+  {
+   "nome": "Comfort e Deluxe",
+   "mq": 47,
+   "persone": 4,
+   "vista": "terrazzo o patio sulla campagna",
+   "testo": "Lavanda, 47 mq con il terrazzo privato e la chaise longue; Ginestra, 57 mq con la cabina armadio e la cucina nell'ex sala di imbottigliamento dell'olio.",
+   "foto": "foto/3.jpg"
+  }
  ],
  "servizi": {
-  "hotel": ["Piscina infinity con cascata cervicale e idromassaggio (da maggio a ottobre)", "Solarium con lettini e ombrelloni", "Bar a bordo piscina con piatti freddi e light lunch", "Colazione a buffet fino alle 10.30", "Palestra", "Area barbecue", "Biciclette a pagamento", "Massaggi e yoga su prenotazione", "Degustazione dell'olio e visita al frantoio", "Parcheggio gratuito e ricarica auto elettriche", "Deposito bagagli", "Uliveto di sei ettari per correre", "Staff che parla inglese"],
-  "camera": ["Patio o giardino privato con tavolo e sedie", "Angolo cottura con lavastoviglie e microonde (tranne le Junior Suite)", "Aria condizionata", "Cassaforte", "Wi-Fi", "Smart TV", "Box doccia king size", "Teli piscina"],
-  "bimbi": ["Bilocali e monolocali per 4 con cucina", "Culla a pagamento", "Zona bassa in piscina", "Biciclette, kayak e SUP per i ragazzi", "Niente di specifico per i più piccoli, dice la struttura"]
+  "hotel": [
+   "Piscina infinity con cascata cervicale e idromassaggio (da maggio a ottobre)",
+   "Solarium con lettini e ombrelloni",
+   "Bar a bordo piscina con piatti freddi e light lunch",
+   "Colazione a buffet fino alle 10.30",
+   "Palestra",
+   "Area barbecue",
+   "Biciclette a pagamento",
+   "Massaggi e yoga su prenotazione",
+   "Degustazione dell'olio e visita al frantoio",
+   "Parcheggio gratuito e ricarica auto elettriche",
+   "Deposito bagagli",
+   "Uliveto di sei ettari per correre",
+   "Staff che parla inglese"
+  ],
+  "camera": [
+   "Patio o giardino privato con tavolo e sedie",
+   "Angolo cottura con lavastoviglie e microonde (tranne le Junior Suite)",
+   "Aria condizionata",
+   "Cassaforte",
+   "Wi-Fi",
+   "Smart TV",
+   "Box doccia king size",
+   "Teli piscina"
+  ],
+  "bimbi": [
+   "Bilocali e monolocali per 4 con cucina",
+   "Culla a pagamento",
+   "Zona bassa in piscina",
+   "Biciclette, kayak e SUP per i ragazzi",
+   "Niente di specifico per i più piccoli, dice la struttura"
+  ]
  },
- "trattamenti": ["Pernottamento e colazione", "Solo pernottamento"],
+ "trattamenti": [
+  "Pernottamento e colazione",
+  "Solo pernottamento"
+ ],
  "tavola": {
   "testo": [
    "Colazione a buffet sotto il gazebo a bordo piscina, fino alle 10.30: torte e crostate fatte in casa, pasticciotti, pane fatto in casa, marmellate, miele, frutta fresca e secca, yogurt, formaggi e salumi locali, uova al momento. Gli ospiti apprezzano che sia tutto fatto in casa: è il servizio più lodato nelle recensioni.",
    "Non c'è un ristorante, e non c'è la mezza pensione. A pranzo il bar della piscina fa piatti freddi e light lunch; a cena cucini tu, oppure vai a Otranto a 2 km. Dalla struttura consigliano volentieri i ristoranti."
   ],
-  "fatti": [["Colazione", "Buffet dolce e salato fino alle 10.30, tutto fatto in casa"], ["Pranzo", "Light lunch e piatti freddi al bar della piscina"], ["Cena", "In casa, con la tua cucina, o a Otranto"]]
+  "fatti": [
+   [
+    "Colazione",
+    "Buffet dolce e salato fino alle 10.30, tutto fatto in casa"
+   ],
+   [
+    "Pranzo",
+    "Light lunch e piatti freddi al bar della piscina"
+   ],
+   [
+    "Cena",
+    "In casa, con la tua cucina, o a Otranto"
+   ]
+  ]
  },
  "prezzi": {
   "da": 60,
   "da_unita": "a unità a notte",
   "da_nota": "Fascia di giugno e settembre indicata dalla struttura",
   "nota": "Fasce a unità a notte indicate dalla struttura. Il prezzo vero te lo dice lei, sulle tue date. Sui portali un monolocale a giugno costa circa 180-195 € a notte: la fascia del questionario è più bassa, da verificare.",
-  "righe": [["Maggio", "da chiedere"], ["Giugno", "60 - 90 €"], ["Luglio", "da chiedere"], ["Agosto", "90 - 130 €"], ["Settembre", "60 - 90 €"], ["Ottobre", "da chiedere"]],
+  "righe": [
+   [
+    "Maggio",
+    "chiedi"
+   ],
+   [
+    "Giugno",
+    "60 - 90 €"
+   ],
+   [
+    "Luglio",
+    "chiedi"
+   ],
+   [
+    "Agosto",
+    "90 - 130 €"
+   ],
+   [
+    "Settembre",
+    "60 - 90 €"
+   ],
+   [
+    "Ottobre",
+    "chiedi"
+   ]
+  ],
   "condizioni": "A luglio e agosto il soggiorno minimo è di 4-6 notti, con arrivo libero. Cancellazione gratuita fino a 20 giorni prima. Il sito promette il miglior prezzo a chi prenota diretto."
  },
  "recensioni": {
   "data": "19 dicembre 2026",
-  "google": {"voto": "5,0", "numero": 100},
-  "booking": {"voto": "9,3", "numero": 239},
-  "tripadvisor": {"voto": "5,0", "numero": 28},
+  "google": {
+   "voto": "5,0",
+   "numero": 100
+  },
+  "booking": {
+   "voto": "9,3",
+   "numero": 239
+  },
+  "tripadvisor": {
+   "voto": "5,0",
+   "numero": 28
+  },
   "frase": "Un'oasi di quiete tra gli ulivi, con una piscina splendida e una colazione fatta in casa.",
   "frase_fonte": "la somma di quello che scrivono",
   "temi_positivi": [
-   {"tema": "Piscina e giardini", "cit": "La piscina era fantastica e l'atmosfera bellissima e rilassante.", "fonte": "Booking.com"},
-   {"tema": "La colazione fatta in casa", "cit": "Varia e deliziosa, con le torte fatte in casa.", "fonte": "Trip.com"},
-   {"tema": "I proprietari", "cit": "La proprietaria è così gentile, ci abbiamo parlato a colazione.", "fonte": "Google"},
-   {"tema": "Pulizia e alloggi moderni", "cit": "Il posto è immacolato, pieno di fiori, con una bella piscina.", "fonte": "Google"},
-   {"tema": "Tranquillità vicino al centro", "cit": "Lontano dalla folla ma vicino al centro e a una spiaggia di sabbia.", "fonte": "Google"}
+   {
+    "tema": "Piscina e giardini",
+    "cit": "La piscina era fantastica e l'atmosfera bellissima e rilassante.",
+    "fonte": "Booking.com"
+   },
+   {
+    "tema": "La colazione fatta in casa",
+    "cit": "Varia e deliziosa, con le torte fatte in casa.",
+    "fonte": "Trip.com"
+   },
+   {
+    "tema": "I proprietari",
+    "cit": "La proprietaria è così gentile, ci abbiamo parlato a colazione.",
+    "fonte": "Google"
+   },
+   {
+    "tema": "Pulizia e alloggi moderni",
+    "cit": "Il posto è immacolato, pieno di fiori, con una bella piscina.",
+    "fonte": "Google"
+   },
+   {
+    "tema": "Tranquillità vicino al centro",
+    "cit": "Lontano dalla folla ma vicino al centro e a una spiaggia di sabbia.",
+    "fonte": "Google"
+   }
   ],
-  "temi_negativi": [
-   {"tema": "Serve l'auto", "cit": "Trenta minuti a piedi su strada di campagna per il centro.", "fonte": "Booking.com, domande e risposte"},
-   {"tema": "Zanzare, niente zanzariere", "cit": "La cura per il verde finisce al cancelletto della tua stanza.", "fonte": "Trip.com, agosto 2024"},
-   {"tema": "Niente ristorante", "cit": "Scelta di cibo e bevande limitata.", "fonte": "Booking.com"}
+  "da_sapere": [
+   "Serve l'auto: il centro è a mezz'ora a piedi su una strada di campagna, il mare a 5-10 minuti di macchina.",
+   "Siete in campagna tra gli ulivi e non ci sono le zanzariere: porta il repellente e chiudi il patio la sera.",
+   "Non c'è il ristorante: a pranzo il bar della piscina, a cena cucini tu o vai a Otranto. Chi lo sa prima ci sta benissimo."
   ]
  },
  "per_chi": {
-  "si": ["Coppie che cercano silenzio e riposo: giardino privato, piscina, massaggi e yoga", "Famiglie con ragazzi dagli 8 anni: bilocali per 4 con cucina, piscina, bici, kayak e SUP", "Chi vuole l'indipendenza di una casa senza rinunciare alla colazione pronta", "Chi ama l'olio e la campagna: frantoio di famiglia e degustazioni"],
-  "no": ["Siete un gruppo di amici o cercate la vita serale: la struttura dice no, qui si viene per il relax", "Vuoi il mare a piedi: serve l'auto, 5-10 minuti", "Vuoi la mezza pensione: non c'è il ristorante", "Hai un cane grande: accettano solo la piccola taglia, fuori dalla zona piscina"]
+  "si": [
+   "Coppie che cercano silenzio e riposo: giardino privato, piscina, massaggi e yoga",
+   "Famiglie con ragazzi dagli 8 anni: bilocali per 4 con cucina, piscina, bici, kayak e SUP",
+   "Chi vuole l'indipendenza di una casa senza rinunciare alla colazione pronta",
+   "Chi ama l'olio e la campagna: frantoio di famiglia e degustazioni"
+  ],
+  "no": [
+   "Siete un gruppo di amici o cercate la vita serale: la struttura dice no, qui si viene per il relax",
+   "Vuoi il mare a piedi: serve l'auto, 5-10 minuti",
+   "Vuoi la mezza pensione: non c'è il ristorante",
+   "Hai un cane grande: accettano solo la piccola taglia, fuori dalla zona piscina"
+  ]
  },
  "dintorni_claim": "Otranto a cinque minuti. Il resto sta a un giro di macchina.",
  "dintorni": [
-  {"nome": "Spiaggia degli Alimini", "dist": "5-10 minuti in auto", "href": "spiagge/spiaggia-degli-alimini/"},
-  {"nome": "Baia dei Turchi", "dist": "6 km", "href": "spiagge/baia-dei-turchi/"},
-  {"nome": "Otranto, il borgo", "dist": "2 km", "href": "salento/otranto/"},
-  {"nome": "Porto Badisco e la cava di bauxite", "dist": "10 km"},
-  {"nome": "Torre dell'Orso", "dist": "12 km", "href": "salento/torre-dellorso/"},
-  {"nome": "Santa Cesarea Terme", "dist": "18 km", "href": "salento/santa-cesarea-terme/"},
-  {"nome": "Galatina", "dist": "35 km", "href": "salento/galatina/"},
-  {"nome": "Lecce", "dist": "45 km", "href": "salento/lecce/"}
+  {
+   "nome": "Spiaggia degli Alimini",
+   "dist": "5-10 minuti in auto",
+   "href": "spiagge/spiaggia-degli-alimini/"
+  },
+  {
+   "nome": "Baia dei Turchi",
+   "dist": "6 km",
+   "href": "spiagge/baia-dei-turchi/"
+  },
+  {
+   "nome": "Otranto, il borgo",
+   "dist": "2 km",
+   "href": "salento/otranto/"
+  },
+  {
+   "nome": "Porto Badisco e la cava di bauxite",
+   "dist": "10 km"
+  },
+  {
+   "nome": "Torre dell'Orso",
+   "dist": "12 km",
+   "href": "salento/torre-dellorso/"
+  },
+  {
+   "nome": "Santa Cesarea Terme",
+   "dist": "18 km",
+   "href": "salento/santa-cesarea-terme/"
+  },
+  {
+   "nome": "Galatina",
+   "dist": "35 km",
+   "href": "salento/galatina/"
+  },
+  {
+   "nome": "Lecce",
+   "dist": "45 km",
+   "href": "salento/lecce/"
+  }
  ],
  "faq": [
-  ["Quanto dista il mare?", "Serve l'auto: 5-10 minuti fino ad Alimini o agli Scaloni, spiagge di sabbia. Non c'è una spiaggia convenzionata né la navetta: ombrellone e lettini si prenotano da soli o alla reception."],
-  ["C'è il parcheggio? E la pulizia è giornaliera?", "Sì a tutte e due: parcheggio gratuito in struttura, pulizia ogni giorno. Sono le domande che fanno tutti."],
-  ["Posso cancellare?", "Gratis fino a 20 giorni dalla data di arrivo, dice la struttura. Confermalo nella richiesta."],
-  ["Posso portare il cane?", "Solo di piccola taglia, con supplemento a notte. Sta negli spazi esterni, non in zona piscina. Ciotole e cucce li mettono loro."],
-  ["Quando è aperto?", "Nel 2027 dal 1° maggio al 17 ottobre. Le date te le conferma la struttura."],
-  ["C'è un soggiorno minimo?", "A luglio e agosto 4-6 notti, con arrivo libero. Negli altri mesi chiedi pure."],
-  ["La richiesta mi impegna?", "No. È gratis e senza impegno: ti risponde la struttura, di solito in giornata, poi decidi tu."]
+  [
+   "Quanto dista il mare?",
+   "Serve l'auto: 5-10 minuti fino ad Alimini o agli Scaloni, spiagge di sabbia. Non c'è una spiaggia convenzionata né la navetta: ombrellone e lettini si prenotano da soli o alla reception."
+  ],
+  [
+   "C'è il parcheggio? E la pulizia è giornaliera?",
+   "Sì a tutte e due: parcheggio gratuito in struttura, pulizia ogni giorno. Sono le domande che fanno tutti."
+  ],
+  [
+   "Posso cancellare?",
+   "Gratis fino a 20 giorni dalla data di arrivo, dice la struttura. Confermalo nella richiesta."
+  ],
+  [
+   "Posso portare il cane?",
+   "Solo di piccola taglia, con supplemento a notte. Sta negli spazi esterni, non in zona piscina. Ciotole e cucce li mettono loro."
+  ],
+  [
+   "Quando è aperto?",
+   "Nel 2027 dal 1° maggio al 17 ottobre. Le date te le conferma la struttura."
+  ],
+  [
+   "C'è un soggiorno minimo?",
+   "A luglio e agosto 4-6 notti, con arrivo libero. Negli altri mesi chiedi pure."
+  ],
+  [
+   "La richiesta mi impegna?",
+   "No. È gratis e senza impegno: ti risponde la struttura, di solito in giornata, poi decidi tu."
+  ]
  ],
  "fonti_testo": "Dal questionario compilato dalla struttura a dicembre 2026, dal suo sito e dalle recensioni pubbliche su Google, Booking e Tripadvisor. Non ci abbiamo dormito: te lo diciamo.",
- "da_confermare": ["le fasce di prezzo (il questionario dice 60-130 €, i portali mostrano di più)", "il voto Google e quello Tripadvisor, letti da riepiloghi", "i prezzi di maggio, luglio e ottobre", "il costo del supplemento cane"],
+ "da_confermare": [
+  "le fasce di prezzo (il questionario dice 60-130 €, i portali mostrano di più)",
+  "il voto Google e quello Tripadvisor, letti da riepiloghi",
+  "i prezzi di maggio, luglio e ottobre",
+  "il costo del supplemento cane"
+ ],
  "foto": [
-  {"src": "foto/1.jpg", "alt": "La piscina infinity di Livantea"},
-  {"src": "foto/2.jpg", "alt": "Gli esterni tra gli ulivi"},
-  {"src": "foto/3.jpg", "alt": "I patii delle unità"},
-  {"src": "foto/4.jpg", "alt": "La colazione a bordo piscina"},
-  {"src": "foto/5.jpg", "alt": "Il bilocale Melograno"},
-  {"src": "foto/6.jpg", "alt": "Una Junior Suite"},
-  {"src": "foto/7.jpg", "alt": "Il giardino di una Superior"},
-  {"src": "foto/8.jpg", "alt": "I massaggi all'aperto"}
+  {
+   "src": "foto/1.jpg",
+   "alt": "La piscina infinity di Livantea"
+  },
+  {
+   "src": "foto/2.jpg",
+   "alt": "Gli esterni tra gli ulivi"
+  },
+  {
+   "src": "foto/3.jpg",
+   "alt": "I patii delle unità"
+  },
+  {
+   "src": "foto/4.jpg",
+   "alt": "La colazione a bordo piscina"
+  },
+  {
+   "src": "foto/5.jpg",
+   "alt": "Il bilocale Melograno"
+  },
+  {
+   "src": "foto/6.jpg",
+   "alt": "Una Junior Suite"
+  },
+  {
+   "src": "foto/7.jpg",
+   "alt": "Il giardino di una Superior"
+  },
+  {
+   "src": "foto/8.jpg",
+   "alt": "I massaggi all'aperto"
+  }
  ]
 }

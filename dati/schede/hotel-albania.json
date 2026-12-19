@@ -13,7 +13,11 @@
  "lead": "Hotel 3 stelle a conduzione familiare nel centro di Otranto, accanto a Porta Terra: spiaggia e vicoli del borgo a piedi, camere rinnovate nel 2025 e colazione a buffet nella sala panoramica sulla baia.",
  "n_camere": 27,
  "n_camere_nota": "rinnovate nel 2025",
- "tre_motivi": ["In centro, a un passo dal mare e dal borgo", "Da oltre quarant'anni la stessa famiglia, i Tenore", "La colazione all'ultimo piano, con vista sulla baia"],
+ "tre_motivi": [
+  "In centro, a un passo dal mare e dal borgo",
+  "Da oltre quarant'anni la stessa famiglia, i Tenore",
+  "La colazione all'ultimo piano, con vista sulla baia"
+ ],
  "descrizione": [
   "L'Hotel Albània sta nel centro di Otranto, accanto a Porta Terra: la spiaggia sotto le mura è a un minuto a piedi, la cattedrale a quattro. È della famiglia Tenore da più di quarant'anni, gli stessi che producono olio in campagna, e nel 2025 è stato rifatto da cima a fondo in uno stile mediterraneo chiaro ed essenziale.",
   "La colazione si fa all'ultimo piano, nella sala panoramica con i tavoli in terrazza: torte e marmellate fatte in casa, pasticciotti, pane fresco, salumi e formaggi, con la baia e il borgo davanti. È la cosa che le recensioni citano più di tutte, insieme al personale.",
@@ -22,95 +26,303 @@
  "consiglio": "A Otranto si gira a piedi: lascia l'auto al parcheggio e dimenticala. Baia dei Turchi e gli Alimini sono a 5-7 km per le giornate di sabbia; la litoranea verso Leuca, con la cava di bauxite e Porto Badisco, è la gita da fare almeno una volta.",
  "fatti_titolo": "Spiaggia, parcheggio e le altre cose che chiedono tutti prima di prenotare",
  "fatti": [
-  ["La spiaggia", "La spiaggia dei Gradoni, sotto le mura, è a pochi passi: sabbia e scogli, spiaggia libera. Per le grandi spiagge di sabbia, Baia dei Turchi e Alimini stanno a 5-7 km."],
-  ["Il parcheggio", "L'hotel non ne ha uno suo: c'è una convenzione con un parcheggio custodito a pagamento a circa 300 metri. Il centro è a traffico limitato dalle 18."],
-  ["Il centro", "Ci sei dentro. Vicoli del borgo, lungomare, ristoranti e negozi a piedi. La stazione è a 12 minuti a piedi: senza auto si sta benissimo."],
-  ["In bici", "Deposito coperto, piccola officina e noleggio: è un hotel bike friendly."],
-  ["Il cane", "Ammessi quelli di piccola taglia, con supplemento, su richiesta."],
-  ["Accessibilità", "Ascensore e camere accessibili. Reception 24 ore."]
+  [
+   "La spiaggia",
+   "La spiaggia dei Gradoni, sotto le mura, è a pochi passi: sabbia e scogli, spiaggia libera. Per le grandi spiagge di sabbia, Baia dei Turchi e Alimini stanno a 5-7 km."
+  ],
+  [
+   "Il parcheggio",
+   "L'hotel non ne ha uno suo: c'è una convenzione con un parcheggio custodito a pagamento a circa 300 metri. Il centro è a traffico limitato dalle 18."
+  ],
+  [
+   "Il centro",
+   "Ci sei dentro. Vicoli del borgo, lungomare, ristoranti e negozi a piedi. La stazione è a 12 minuti a piedi: senza auto si sta benissimo."
+  ],
+  [
+   "In bici",
+   "Deposito coperto, piccola officina e noleggio: è un hotel bike friendly."
+  ],
+  [
+   "Il cane",
+   "Ammessi quelli di piccola taglia, con supplemento, su richiesta."
+  ],
+  [
+   "Accessibilità",
+   "Ascensore e camere accessibili. Reception 24 ore."
+  ]
  ],
  "camere_intro": "Rinnovate nel 2025: aria condizionata, minibar, cassaforte, TV e Wi-Fi. Dalla Standard alla Suite con il balcone sulla baia. Culla su richiesta a 10 € a notte; bambini fino a 5 anni gratis nel letto esistente.",
  "camere": [
-  {"nome": "Standard", "persone": 3, "testo": "Matrimoniale, doppia o tripla. Luminosa ed essenziale, in stile mediterraneo. Per chi dorme qui e vive fuori.", "foto": "foto/6.jpg"},
-  {"nome": "Superior", "persone": 4, "testo": "Più ampia della Standard, con il rovere chiaro. Ce ne sono con balcone, con giardino o patio, triple e quadruple.", "foto": "foto/6.jpg"},
-  {"nome": "Junior Suite", "mq": 35, "persone": 4, "testo": "Angolo relax con divano e bagno grande con doccia a parete. In versione family ospita fino a quattro. La Junior Suite Dependance ha l'ingresso indipendente e il patio privato.", "foto": "foto/7.jpg"},
-  {"nome": "Suite", "persone": 4, "vista": "la baia di Otranto dal balcone", "testo": "Al terzo piano: soggiorno e camera, due bagni di cui uno con vasca idromassaggio, divano letto. È l'unica con il balcone privato sulla baia.", "foto": "foto/4.jpg"}
+  {
+   "nome": "Standard",
+   "persone": 3,
+   "testo": "Matrimoniale, doppia o tripla. Luminosa ed essenziale, in stile mediterraneo. Per chi dorme qui e vive fuori.",
+   "foto": "foto/6.jpg"
+  },
+  {
+   "nome": "Superior",
+   "persone": 4,
+   "testo": "Più ampia della Standard, con il rovere chiaro. Ce ne sono con balcone, con giardino o patio, triple e quadruple.",
+   "foto": "foto/6.jpg"
+  },
+  {
+   "nome": "Junior Suite",
+   "mq": 35,
+   "persone": 4,
+   "testo": "Angolo relax con divano e bagno grande con doccia a parete. In versione family ospita fino a quattro. La Junior Suite Dependance ha l'ingresso indipendente e il patio privato.",
+   "foto": "foto/7.jpg"
+  },
+  {
+   "nome": "Suite",
+   "persone": 4,
+   "vista": "la baia di Otranto dal balcone",
+   "testo": "Al terzo piano: soggiorno e camera, due bagni di cui uno con vasca idromassaggio, divano letto. È l'unica con il balcone privato sulla baia.",
+   "foto": "foto/4.jpg"
+  }
  ],
  "servizi": {
-  "hotel": ["Reception 24 ore", "Sala colazione panoramica con terrazza", "Ristorante all'attico, su prenotazione per gruppi", "Bar e hall con angolo lettura", "Ascensore", "Parcheggio convenzionato a 300 m, a pagamento", "Deposito bici coperto, officina e noleggio", "Transfer da aeroporto e stazione su richiesta", "Escursioni guidate nel Salento", "Camere accessibili", "Struttura non fumatori"],
-  "camera": ["Aria condizionata", "Minibar", "Cassaforte", "TV", "Wi-Fi", "Servizio in camera"],
-  "bimbi": ["Camere quadruple e Junior Suite family", "Culla a 10 € a notte", "Bambini fino a 5 anni gratis nel letto esistente"]
+  "hotel": [
+   "Reception 24 ore",
+   "Sala colazione panoramica con terrazza",
+   "Ristorante all'attico, su prenotazione per gruppi",
+   "Bar e hall con angolo lettura",
+   "Ascensore",
+   "Parcheggio convenzionato a 300 m, a pagamento",
+   "Deposito bici coperto, officina e noleggio",
+   "Transfer da aeroporto e stazione su richiesta",
+   "Escursioni guidate nel Salento",
+   "Camere accessibili",
+   "Struttura non fumatori"
+  ],
+  "camera": [
+   "Aria condizionata",
+   "Minibar",
+   "Cassaforte",
+   "TV",
+   "Wi-Fi",
+   "Servizio in camera"
+  ],
+  "bimbi": [
+   "Camere quadruple e Junior Suite family",
+   "Culla a 10 € a notte",
+   "Bambini fino a 5 anni gratis nel letto esistente"
+  ]
  },
- "trattamenti": ["Pernottamento e colazione"],
+ "trattamenti": [
+  "Pernottamento e colazione"
+ ],
  "tavola": {
   "testo": [
    "Colazione a buffet nella sala panoramica al terzo piano, con i tavoli in terrazza sulla baia: torte e marmellate fatte in casa, cornetti, pasticciotti, pane fresco, salumi, formaggi, yogurt, frutta, succhi e bevande calde espresse. Ci sono opzioni senza glutine, e la colazione in camera su richiesta.",
    "Il ristorante all'attico fa cucina mediterranea e salentina con i prodotti dell'azienda agricola di famiglia e l'olio Tenore, ma lavora su prenotazione per gruppi da dieci: la mezza pensione per chi viene in due non è prevista. Per cena, Otranto è lì sotto."
   ],
-  "fatti": [["Colazione", "Buffet dolce e salato con vista, anche senza glutine"], ["Cena", "Fuori: il centro è a piedi. Il ristorante dell'hotel è per gruppi su prenotazione"]]
+  "fatti": [
+   [
+    "Colazione",
+    "Buffet dolce e salato con vista, anche senza glutine"
+   ],
+   [
+    "Cena",
+    "Fuori: il centro è a piedi. Il ristorante dell'hotel è per gruppi su prenotazione"
+   ]
+  ]
  },
  "prezzi": {
   "da": 110,
   "da_unita": "a camera a notte",
   "da_nota": "Fascia bassa vista sui portali, da confermare",
   "nota": "L'hotel non ha compilato il questionario con le fasce: questi sono prezzi visti sui portali a dicembre 2026, in doppia con colazione. Quello vero te lo dice la struttura, sulle tue date.",
-  "righe": [["Bassa stagione", "da circa 110 €"], ["Giugno", "circa 150 €"], ["Luglio e agosto", "da chiedere"], ["Suite", "da circa 240 €"]],
+  "righe": [
+   [
+    "Bassa stagione",
+    "da circa 110 €"
+   ],
+   [
+    "Giugno",
+    "circa 150 €"
+   ],
+   [
+    "Luglio e agosto",
+    "chiedi"
+   ],
+   [
+    "Suite",
+    "da circa 240 €"
+   ]
+  ],
   "condizioni": "Prenotando diretto, chiedi se c'è una condizione migliore: spesso c'è."
  },
  "recensioni": {
   "data": "19 dicembre 2026",
-  "google": {"voto": "4,3", "numero": 240},
-  "booking": {"voto": "9,2", "numero": 268},
-  "tripadvisor": {"voto": "4,3", "numero": 415},
+  "google": {
+   "voto": "4,3",
+   "numero": 240
+  },
+  "booking": {
+   "voto": "9,2",
+   "numero": 268
+  },
+  "tripadvisor": {
+   "voto": "4,3",
+   "numero": 415
+  },
   "nota": "Letto per te su Google, Booking e Tripadvisor, dove è al 15° posto su 40 hotel di Otranto. Su Booking la posizione prende 9,8. Voti al 19 dicembre 2026.",
   "frase": "A due passi dalla spiaggia e dal centro storico, colazione vista mare, staff gentilissimo.",
   "frase_fonte": "la somma di quello che scrivono",
   "temi_positivi": [
-   {"tema": "La posizione", "cit": "A pochi metri dal mare e dal centro storico.", "fonte": "Booking.com"},
-   {"tema": "La colazione con vista", "cit": "La veduta dalla sala colazione ogni volta lascia incantati.", "fonte": "Tripadvisor"},
-   {"tema": "La famiglia e lo staff", "cit": "Personale gentile, disponibile e sempre sorridente.", "fonte": "Tripadvisor"},
-   {"tema": "La pulizia", "cit": "Pulito, posizione strategica, proprietari gentilissimi.", "fonte": "Google"},
-   {"tema": "Le camere rinnovate", "cit": "Camere confortevoli, rinnovate e spaziose.", "fonte": "Tripadvisor"}
+   {
+    "tema": "La posizione",
+    "cit": "A pochi metri dal mare e dal centro storico.",
+    "fonte": "Booking.com"
+   },
+   {
+    "tema": "La colazione con vista",
+    "cit": "La veduta dalla sala colazione ogni volta lascia incantati.",
+    "fonte": "Tripadvisor"
+   },
+   {
+    "tema": "La famiglia e lo staff",
+    "cit": "Personale gentile, disponibile e sempre sorridente.",
+    "fonte": "Tripadvisor"
+   },
+   {
+    "tema": "La pulizia",
+    "cit": "Pulito, posizione strategica, proprietari gentilissimi.",
+    "fonte": "Google"
+   },
+   {
+    "tema": "Le camere rinnovate",
+    "cit": "Camere confortevoli, rinnovate e spaziose.",
+    "fonte": "Tripadvisor"
+   }
   ],
-  "temi_negativi": [
-   {"tema": "Il parcheggio non in struttura", "cit": "A pagamento, a qualche minuto a piedi.", "fonte": "Booking.com"},
-   {"tema": "Hotel essenziale", "cit": "Senza fronzoli, ma molto pulito.", "fonte": "Booking.com"},
-   {"tema": "Wi-Fi e aria condizionata, in recensioni vecchie", "cit": "Lamentele precedenti alla ristrutturazione del 2025.", "fonte": "Momondo, Trip.com"}
+  "da_sapere": [
+   "Il parcheggio non è dell'hotel: convenzionato a 300 metri, a pagamento. Lascia l'auto e dimenticala, qui si gira a piedi.",
+   "È un hotel essenziale, rinnovato nel 2025: pulito e curato, senza piscina né spiaggia privata. Il lusso è la posizione.",
+   "Le vecchie recensioni parlano di Wi-Fi e aria condizionata deboli: sono di prima della ristrutturazione. Se ti serve il Wi-Fi per lavorare, chiedilo nella richiesta."
   ]
  },
  "per_chi": {
-  "si": ["Coppie: Otranto sotto casa, colazione panoramica, la Suite con idromassaggio e balcone sulla baia", "Chi viaggia senza auto: stazione a 12 minuti, tutto a piedi", "Cicloturisti: deposito coperto, officina e noleggio", "Famiglie che vogliono il borgo più del villaggio: quadruple e Junior Suite family"],
-  "no": ["Cerchi piscina o spiaggia privata: qui non ci sono, è un hotel di città", "Vuoi la mezza pensione: c'è solo la colazione, a cena si esce", "Vuoi parcheggiare sotto l'hotel: il parcheggio convenzionato è a 300 metri", "Hai un cane grande: accettano solo la piccola taglia"]
+  "si": [
+   "Coppie: Otranto sotto casa, colazione panoramica, la Suite con idromassaggio e balcone sulla baia",
+   "Chi viaggia senza auto: stazione a 12 minuti, tutto a piedi",
+   "Cicloturisti: deposito coperto, officina e noleggio",
+   "Famiglie che vogliono il borgo più del villaggio: quadruple e Junior Suite family"
+  ],
+  "no": [
+   "Cerchi piscina o spiaggia privata: qui non ci sono, è un hotel di città",
+   "Vuoi la mezza pensione: c'è solo la colazione, a cena si esce",
+   "Vuoi parcheggiare sotto l'hotel: il parcheggio convenzionato è a 300 metri",
+   "Hai un cane grande: accettano solo la piccola taglia"
+  ]
  },
  "dintorni_claim": "Otranto a piedi. Il resto sta a un giro di macchina.",
  "dintorni": [
-  {"nome": "Spiaggia dei Gradoni", "dist": "1 minuto a piedi"},
-  {"nome": "Cattedrale e borgo antico", "dist": "4 minuti a piedi", "href": "salento/otranto/"},
-  {"nome": "Baia dei Turchi", "dist": "6 km", "href": "spiagge/baia-dei-turchi/"},
-  {"nome": "Alimini", "dist": "7 km", "href": "spiagge/spiaggia-degli-alimini/"},
-  {"nome": "Porto Badisco e la cava di bauxite", "dist": "8 km"},
-  {"nome": "Santa Cesarea Terme", "dist": "16 km", "href": "salento/santa-cesarea-terme/"},
-  {"nome": "Torre dell'Orso", "dist": "15 km", "href": "salento/torre-dellorso/"},
-  {"nome": "Lecce", "dist": "45 km", "href": "salento/lecce/"}
+  {
+   "nome": "Spiaggia dei Gradoni",
+   "dist": "1 minuto a piedi"
+  },
+  {
+   "nome": "Cattedrale e borgo antico",
+   "dist": "4 minuti a piedi",
+   "href": "salento/otranto/"
+  },
+  {
+   "nome": "Baia dei Turchi",
+   "dist": "6 km",
+   "href": "spiagge/baia-dei-turchi/"
+  },
+  {
+   "nome": "Alimini",
+   "dist": "7 km",
+   "href": "spiagge/spiaggia-degli-alimini/"
+  },
+  {
+   "nome": "Porto Badisco e la cava di bauxite",
+   "dist": "8 km"
+  },
+  {
+   "nome": "Santa Cesarea Terme",
+   "dist": "16 km",
+   "href": "salento/santa-cesarea-terme/"
+  },
+  {
+   "nome": "Torre dell'Orso",
+   "dist": "15 km",
+   "href": "salento/torre-dellorso/"
+  },
+  {
+   "nome": "Lecce",
+   "dist": "45 km",
+   "href": "salento/lecce/"
+  }
  ],
  "faq": [
-  ["Dov'è il parcheggio?", "L'hotel non ne ha uno suo. C'è una convenzione con un parcheggio custodito a pagamento a circa 300 metri; le recensioni citano anche il parcheggio pubblico Catone, a 5 minuti. Dalle 18 il centro è a traffico limitato."],
-  ["Qual è la spiaggia più vicina?", "Quella dei Gradoni, sotto le mura, a un minuto: libera, sabbia e scogli. Per la sabbia lunga, Baia dei Turchi e Alimini a 5-7 km."],
-  ["Si può cenare in hotel?", "Il ristorante all'attico lavora su prenotazione per gruppi da dieci. In due no: si esce, e a Otranto non è un sacrificio."],
-  ["Posso portare il cane?", "Sì, di piccola taglia, con supplemento, su richiesta."],
-  ["Quando è aperto?", "Non è dichiarato sul sito: i portali vendono camere anche a dicembre, quindi probabilmente tutto l'anno. Te lo conferma la struttura."],
-  ["La richiesta mi impegna?", "No. È gratis e senza impegno: ti risponde la struttura, poi decidi tu."]
+  [
+   "Dov'è il parcheggio?",
+   "L'hotel non ne ha uno suo. C'è una convenzione con un parcheggio custodito a pagamento a circa 300 metri; le recensioni citano anche il parcheggio pubblico Catone, a 5 minuti. Dalle 18 il centro è a traffico limitato."
+  ],
+  [
+   "Qual è la spiaggia più vicina?",
+   "Quella dei Gradoni, sotto le mura, a un minuto: libera, sabbia e scogli. Per la sabbia lunga, Baia dei Turchi e Alimini a 5-7 km."
+  ],
+  [
+   "Si può cenare in hotel?",
+   "Il ristorante all'attico lavora su prenotazione per gruppi da dieci. In due no: si esce, e a Otranto non è un sacrificio."
+  ],
+  [
+   "Posso portare il cane?",
+   "Sì, di piccola taglia, con supplemento, su richiesta."
+  ],
+  [
+   "Quando è aperto?",
+   "Non è dichiarato sul sito: i portali vendono camere anche a dicembre, quindi probabilmente tutto l'anno. Te lo conferma la struttura."
+  ],
+  [
+   "La richiesta mi impegna?",
+   "No. È gratis e senza impegno: ti risponde la struttura, poi decidi tu."
+  ]
  ],
  "fonti_testo": "Dal sito dell'hotel e dalle recensioni pubbliche su Google, Booking e Tripadvisor. L'hotel non ha ancora compilato il nostro questionario: quando lo fa, aggiorniamo. Non ci abbiamo dormito: te lo diciamo.",
- "da_confermare": ["il periodo di apertura", "il numero di camere (27 o 28)", "i prezzi per stagione", "il costo del supplemento cane", "il tempo medio di risposta"],
+ "da_confermare": [
+  "il periodo di apertura",
+  "il numero di camere (27 o 28)",
+  "i prezzi per stagione",
+  "il costo del supplemento cane",
+  "il tempo medio di risposta"
+ ],
  "foto": [
-  {"src": "foto/1.jpg", "alt": "Hotel Albània, l'esterno accanto a Porta Terra"},
-  {"src": "foto/2.jpg", "alt": "La terrazza della colazione sulla baia di Otranto"},
-  {"src": "foto/3.jpg", "alt": "Il buffet della colazione"},
-  {"src": "foto/4.jpg", "alt": "La Suite con vista mare"},
-  {"src": "foto/5.jpg", "alt": "La Suite, il soggiorno"},
-  {"src": "foto/6.jpg", "alt": "Camera Deluxe"},
-  {"src": "foto/7.jpg", "alt": "Junior Suite"},
-  {"src": "foto/8.jpg", "alt": "La hall con l'angolo lettura"}
+  {
+   "src": "foto/1.jpg",
+   "alt": "Hotel Albània, l'esterno accanto a Porta Terra"
+  },
+  {
+   "src": "foto/2.jpg",
+   "alt": "La terrazza della colazione sulla baia di Otranto"
+  },
+  {
+   "src": "foto/3.jpg",
+   "alt": "Il buffet della colazione"
+  },
+  {
+   "src": "foto/4.jpg",
+   "alt": "La Suite con vista mare"
+  },
+  {
+   "src": "foto/5.jpg",
+   "alt": "La Suite, il soggiorno"
+  },
+  {
+   "src": "foto/6.jpg",
+   "alt": "Camera Deluxe"
+  },
+  {
+   "src": "foto/7.jpg",
+   "alt": "Junior Suite"
+  },
+  {
+   "src": "foto/8.jpg",
+   "alt": "La hall con l'angolo lettura"
+  }
  ]
 }

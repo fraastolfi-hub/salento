@@ -14,8 +14,14 @@
  "n_camere": 48,
  "n_camere_nota": "in quattro tipi",
  "risposta": "Entro 4 ore",
- "apertura": {"tutto_anno": true},
- "tre_motivi": ["La spiaggia privata a 50 metri", "La cucina, con lo chef Fabio Vulpitta", "La vacanza completa: spiaggia, parcheggio, piscina, spa e ristorante nello stesso posto"],
+ "apertura": {
+  "tutto_anno": true
+ },
+ "tre_motivi": [
+  "La spiaggia privata a 50 metri",
+  "La cucina, con lo chef Fabio Vulpitta",
+  "La vacanza completa: spiaggia, parcheggio, piscina, spa e ristorante nello stesso posto"
+ ],
  "descrizione": [
   "Le Dune Suite Hotel sta sul lungomare di Porto Cesareo, dentro l'area marina protetta, con il Lido Le Dune davanti: si attraversa la strada e sei sulla sabbia bianca. È un quattro stelle recente, con 48 camere, una piscina panoramica con idromassaggio al primo piano, il centro benessere BeautyLife, un ristorante interno e il ristorante Aqua sulla spiaggia, aperto anche a chi non dorme qui.",
   "È l'hotel di chi vuole fermarsi in un posto e non spostarsi più: spiaggia, piscina, spa, cena e parcheggio gratuito stanno tutti qui. Il centro di Porto Cesareo è a un paio di chilometri: a piedi è una passeggiata lunga, meglio in bici o con la navetta che ferma a 100 metri.",
@@ -24,97 +30,344 @@
  "consiglio": "Dall'hotel consigliano una giornata a Lecce. Noi aggiungiamo: Porto Selvaggio è a un quarto d'ora, e Punta Prosciutto a venti minuti. Dal 15 giugno al 15 settembre la sera ci sono le cene a tema: barbecue di pesce, cena tradizionale, serata di gala.",
  "fatti_titolo": "Spiaggia, parcheggio e le altre cose che chiedono tutti prima di prenotare",
  "fatti": [
-  ["La spiaggia", "Il Lido Le Dune, spiaggia della struttura, a meno di tre minuti a piedi. Si attraversa la strada. Sabbia bianca, fondale basso."],
-  ["Ombrellone e lettini", "Facoltativi, a pagamento, dalla seconda alla quinta fila: 30 € al giorno a giugno e settembre, 35 € a luglio, 40 € ad agosto. Un ombrellone e due lettini per camera, non si aggiungono lettini. Prima fila su richiesta, 110 € in più a settimana."],
-  ["Il parcheggio", "Gratuito, in struttura, con garage. C'è la colonnina per le auto elettriche."],
-  ["Il centro", "Bar e ristoranti a meno di 5 minuti a piedi. Il centro di Porto Cesareo è a circa 2 km: navetta a 100 metri, oppure biciclette a noleggio."],
-  ["Il rumore", "Vicino c'è un grande parcheggio pubblico dove d'estate fanno eventi musicali e festival, e un campetto da basket frequentato. Le camere sono insonorizzate. Lo dice l'hotel stesso: apprezziamo."],
-  ["Accessibilità", "Ascensore, e una persona in sedia a rotelle può soggiornare."]
+  [
+   "La spiaggia",
+   "Il Lido Le Dune, spiaggia della struttura, a meno di tre minuti a piedi. Si attraversa la strada. Sabbia bianca, fondale basso."
+  ],
+  [
+   "Ombrellone e lettini",
+   "Facoltativi, a pagamento, dalla seconda alla quinta fila: 30 € al giorno a giugno e settembre, 35 € a luglio, 40 € ad agosto. Un ombrellone e due lettini per camera, non si aggiungono lettini. Prima fila su richiesta, 110 € in più a settimana."
+  ],
+  [
+   "Il parcheggio",
+   "Gratuito, in struttura, con garage. C'è la colonnina per le auto elettriche."
+  ],
+  [
+   "Il centro",
+   "Bar e ristoranti a meno di 5 minuti a piedi. Il centro di Porto Cesareo è a circa 2 km: navetta a 100 metri, oppure biciclette a noleggio."
+  ],
+  [
+   "Il rumore",
+   "Vicino c'è un grande parcheggio pubblico dove d'estate fanno eventi musicali e festival, e un campetto da basket frequentato. Le camere sono insonorizzate. Lo dice l'hotel stesso: apprezziamo."
+  ],
+  [
+   "Accessibilità",
+   "Ascensore, e una persona in sedia a rotelle può soggiornare."
+  ]
  ],
  "camere_intro": "Tutte con balcone o terrazzo, aria condizionata e riscaldamento, frigobar, cassaforte, Wi-Fi, box doccia, set cortesia e TV satellitare. Al massimo 4 persone per camera. Niente camere fronte mare: dal balcone delle Deluxe si vede uno scorcio di mare, le altre guardano il giardino interno o l'esterno. Culla a pagamento.",
  "camere": [
-  {"nome": "Deluxe", "mq": 30, "persone": 3, "vista": "scorcio di mare laterale", "testo": "La camera più curata: materiali di pregio, letto king di 2 metri e divano letto per il terzo ospite. È l'unica da cui, affacciandoti dal balconcino, vedi un pezzo di mare.", "foto": "foto/4.jpg"},
-  {"nome": "Superior", "mq": 25, "persone": 3, "vista": "giardino interno o esterno", "testo": "Colori tenui, letto king 180×200 e un divano letto per una terza persona, adulto o bambino. Balcone con due sedie.", "foto": "foto/5.jpg"},
-  {"nome": "Family Superior", "mq": 25, "persone": 4, "vista": "giardino interno o esterno", "testo": "La Superior per le famiglie: letto matrimoniale king e un letto a castello a scomparsa nella parete attrezzata. Due adulti e due bambini fino a 12 anni.", "foto": "foto/5.jpg"},
-  {"nome": "Suite", "mq": 55, "persone": 4, "vista": "piano terra, senza vista mare", "testo": "Vasca idromassaggio al centro della camera, due balconi privati, angolo bar e macchina del caffè. Per chi viene per stare in camera, non per guardare fuori.", "foto": "foto/3.jpg"}
+  {
+   "nome": "Deluxe",
+   "mq": 30,
+   "persone": 3,
+   "vista": "scorcio di mare laterale",
+   "testo": "La camera più curata: materiali di pregio, letto king di 2 metri e divano letto per il terzo ospite. È l'unica da cui, affacciandoti dal balconcino, vedi un pezzo di mare.",
+   "foto": "foto/4.jpg"
+  },
+  {
+   "nome": "Superior",
+   "mq": 25,
+   "persone": 3,
+   "vista": "giardino interno o esterno",
+   "testo": "Colori tenui, letto king 180×200 e un divano letto per una terza persona, adulto o bambino. Balcone con due sedie.",
+   "foto": "foto/5.jpg"
+  },
+  {
+   "nome": "Family Superior",
+   "mq": 25,
+   "persone": 4,
+   "vista": "giardino interno o esterno",
+   "testo": "La Superior per le famiglie: letto matrimoniale king e un letto a castello a scomparsa nella parete attrezzata. Due adulti e due bambini fino a 12 anni.",
+   "foto": "foto/5.jpg"
+  },
+  {
+   "nome": "Suite",
+   "mq": 55,
+   "persone": 4,
+   "vista": "piano terra, senza vista mare",
+   "testo": "Vasca idromassaggio al centro della camera, due balconi privati, angolo bar e macchina del caffè. Per chi viene per stare in camera, non per guardare fuori.",
+   "foto": "foto/3.jpg"
+  }
  ],
  "servizi": {
-  "hotel": ["Reception 24 ore", "Piscina panoramica con idromassaggio e solarium (stagionale)", "Centro benessere BeautyLife", "Palestra", "Ristorante interno e ristorante Aqua sulla spiaggia", "Lounge bar e bar in piscina", "Spiaggia della struttura (Lido Le Dune), servizio a pagamento", "Parcheggio gratuito e garage", "Ricarica auto elettriche", "Biciclette a pagamento", "Lavanderia", "Sale meeting", "Staff che parla inglese, francese e tedesco"],
-  "camera": ["Balcone o terrazzo", "Insonorizzate", "Aria condizionata e riscaldamento", "Frigobar", "Cassaforte", "Wi-Fi", "Box doccia e set cortesia", "TV satellitare"],
-  "bimbi": ["Piscina per bambini", "Menù bambini e cena anticipata per i più piccoli", "Seggioloni e pappe su richiesta: il bar scalda il latte, e per le pappe mettono a disposizione la cucina dell'hotel anche quando è chiusa", "Culla a pagamento", "Kayak e SUP per i ragazzi", "Serate a tema d'estate"],
-  "benessere": ["Massaggi e trattamenti", "Idromassaggio", "Bagno turco e sauna", "Cascata di ghiaccio e docce emozionali", "Accappatoio, ciabatte e cuffia forniti", "Solo adulti, su prenotazione"]
+  "hotel": [
+   "Reception 24 ore",
+   "Piscina panoramica con idromassaggio e solarium (stagionale)",
+   "Centro benessere BeautyLife",
+   "Palestra",
+   "Ristorante interno e ristorante Aqua sulla spiaggia",
+   "Lounge bar e bar in piscina",
+   "Spiaggia della struttura (Lido Le Dune), servizio a pagamento",
+   "Parcheggio gratuito e garage",
+   "Ricarica auto elettriche",
+   "Biciclette a pagamento",
+   "Lavanderia",
+   "Sale meeting",
+   "Staff che parla inglese, francese e tedesco"
+  ],
+  "camera": [
+   "Balcone o terrazzo",
+   "Insonorizzate",
+   "Aria condizionata e riscaldamento",
+   "Frigobar",
+   "Cassaforte",
+   "Wi-Fi",
+   "Box doccia e set cortesia",
+   "TV satellitare"
+  ],
+  "bimbi": [
+   "Piscina per bambini",
+   "Menù bambini e cena anticipata per i più piccoli",
+   "Seggioloni e pappe su richiesta: il bar scalda il latte, e per le pappe mettono a disposizione la cucina dell'hotel anche quando è chiusa",
+   "Culla a pagamento",
+   "Kayak e SUP per i ragazzi",
+   "Serate a tema d'estate"
+  ],
+  "benessere": [
+   "Massaggi e trattamenti",
+   "Idromassaggio",
+   "Bagno turco e sauna",
+   "Cascata di ghiaccio e docce emozionali",
+   "Accappatoio, ciabatte e cuffia forniti",
+   "Solo adulti, su prenotazione"
+  ]
  },
- "trattamenti": ["Mezza pensione", "Pernottamento e colazione", "Pensione completa"],
+ "trattamenti": [
+  "Mezza pensione",
+  "Pernottamento e colazione",
+  "Pensione completa"
+ ],
  "tavola": {
   "testo": [
    "Colazione a buffet, dolce e salata, fino alle 10: torte e pasticciotti fatti in casa, frutta dell'orto o di produttori vicini, formaggi e salumi locali, uova al momento, e d'estate crêpes e wafer.",
    "In cucina c'è uno chef con la sua brigata, Fabio Vulpitta: cucina italiana e mediterranea, pesce ogni giorno con pescato locale comprato in giornata, pasta e dolci fatti in casa, vini del territorio, e la pizza. In mezza pensione la cena è di quattro o più portate con due o tre piatti a scelta per portata, bevande escluse, a turno unico e orario fisso.",
    "A pranzo si mangia nel giardino del ristorante Aqua. Aqua è l'unico ristorante aperto anche a chi non dorme qui, sulla spiaggia: le recensioni si dividono tra chi lo trova eccellente e chi lo trova caro."
   ],
-  "fatti": [["Colazione", "Buffet dolce e salato fino alle 10"], ["Mezza pensione", "Quattro o più portate, 2-3 piatti a scelta per portata, bevande escluse, turno unico"], ["Esigenze alimentari", "Celiachia, intolleranze, vegetariani, vegani"], ["Bambini", "Menù bambini, cena anticipata, seggioloni, pappe su richiesta"]]
+  "fatti": [
+   [
+    "Colazione",
+    "Buffet dolce e salato fino alle 10"
+   ],
+   [
+    "Mezza pensione",
+    "Quattro o più portate, 2-3 piatti a scelta per portata, bevande escluse, turno unico"
+   ],
+   [
+    "Esigenze alimentari",
+    "Celiachia, intolleranze, vegetariani, vegani"
+   ],
+   [
+    "Bambini",
+    "Menù bambini, cena anticipata, seggioloni, pappe su richiesta"
+   ]
+  ]
  },
  "prezzi": {
   "da": 90,
   "da_unita": "a camera a notte",
   "da_nota": "Fascia di giugno e settembre indicata dalla struttura",
   "nota": "Fasce a camera a notte indicate dalla struttura. Il prezzo vero te lo dice lei, sulle tue date. La formula che vendono di più è la mezza pensione.",
-  "righe": [["Giugno", "90 - 130 €"], ["Luglio", "da chiedere"], ["Agosto", "oltre 180 €"], ["Settembre", "90 - 130 €"], ["Inverno e feste", "pacchetti sul sito"], ["Spiaggia", "30 - 40 € al giorno"]],
+  "righe": [
+   [
+    "Giugno",
+    "90 - 130 €"
+   ],
+   [
+    "Luglio",
+    "chiedi"
+   ],
+   [
+    "Agosto",
+    "oltre 180 €"
+   ],
+   [
+    "Settembre",
+    "90 - 130 €"
+   ],
+   [
+    "Inverno e feste",
+    "pacchetti sul sito"
+   ],
+   [
+    "Spiaggia",
+    "30 - 40 € al giorno"
+   ]
+  ],
   "condizioni": "A luglio e agosto il soggiorno minimo è una settimana, con arrivo libero. Il servizio spiaggia è sempre a parte."
  },
  "recensioni": {
   "data": "19 dicembre 2026",
-  "booking": {"voto": "8,5", "numero": 301},
-  "tripadvisor": {"voto": "4,3", "numero": 699},
+  "booking": {
+   "voto": "8,5",
+   "numero": 301
+  },
+  "tripadvisor": {
+   "voto": "4,3",
+   "numero": 699
+  },
   "nota": "Letto per te su Booking e Tripadvisor, dove è al 7° posto su 36 hotel di Porto Cesareo. Il voto Google non siamo riusciti a leggerlo. Voti al 19 dicembre 2026.",
   "frase": "Struttura molto bella vicinissima al mare, camere spaziose, colazione ottima, personale disponibile e cordiale.",
   "frase_fonte": "la somma di quello che scrivono",
   "temi_positivi": [
-   {"tema": "La spiaggia a 50 metri", "cit": "Hotel a 50 metri dalla spiaggia con un mare da urlo.", "fonte": "Tripadvisor, agosto 2026"},
-   {"tema": "Il personale", "cit": "Sono tutti sempre super disponibili e gentili.", "fonte": "Tripadvisor, luglio 2026"},
-   {"tema": "Pulizia e camere spaziose", "cit": "Camere pulitissime e dotate di ogni confort.", "fonte": "Tripadvisor, ottobre 2026"},
-   {"tema": "La colazione", "cit": "Colazione ottima con una grande varietà.", "fonte": "Booking.com, ottobre 2026"},
-   {"tema": "Piscina sul tetto e spa", "cit": "Una spa incantevole.", "fonte": "Tripadvisor, ottobre 2026"}
+   {
+    "tema": "La spiaggia a 50 metri",
+    "cit": "Hotel a 50 metri dalla spiaggia con un mare da urlo.",
+    "fonte": "Tripadvisor, agosto 2026"
+   },
+   {
+    "tema": "Il personale",
+    "cit": "Sono tutti sempre super disponibili e gentili.",
+    "fonte": "Tripadvisor, luglio 2026"
+   },
+   {
+    "tema": "Pulizia e camere spaziose",
+    "cit": "Camere pulitissime e dotate di ogni confort.",
+    "fonte": "Tripadvisor, ottobre 2026"
+   },
+   {
+    "tema": "La colazione",
+    "cit": "Colazione ottima con una grande varietà.",
+    "fonte": "Booking.com, ottobre 2026"
+   },
+   {
+    "tema": "Piscina sul tetto e spa",
+    "cit": "Una spa incantevole.",
+    "fonte": "Tripadvisor, ottobre 2026"
+   }
   ],
-  "temi_negativi": [
-   {"tema": "Il servizio fuori stagione", "cit": "Questo non è assolutamente un servizio da 4 stelle.", "fonte": "Tripadvisor, maggio 2026: bar chiusi, poco personale"},
-   {"tema": "La colazione, per qualcuno", "cit": "Poca varietà, e qualcosa finisce presto.", "fonte": "Booking.com, riassunto degli ultimi 12 mesi"},
-   {"tema": "Il ristorante Aqua", "cit": "Caro per quello che offre.", "fonte": "Tripadvisor, più recensioni"}
+  "da_sapere": [
+   "Fuori stagione piscina, bar sul tetto e Garden sono chiusi e il personale è ridotto: se vieni a maggio o in autunno, chiedi cosa trovi aperto.",
+   "A colazione arriva presto chi vuole scegliere: verso la fine qualcosa finisce.",
+   "Il ristorante Aqua sulla spiaggia è il più bello e il più caro: per una cena normale c'è il ristorante dell'hotel, in mezza pensione."
   ]
  },
  "per_chi": {
-  "si": ["Famiglie con ragazzi dagli 8 ai 14 anni: piscina, spiaggia a due passi, SUP e kayak", "Persone sopra i 60: tutto nello stesso posto, ristorante in casa, serate a tema da metà giugno a metà settembre", "Coppie: spa solo adulti, piscina sul tetto, cena al tramonto da Aqua", "Chi vuole la vacanza risolta: spiaggia, piscina, spa, cena e parcheggio senza riprendere la macchina"],
-  "no": ["Viaggi con il cane: non accettano animali", "Cerchi la vita serale sotto casa: il centro è a 2 km, ti devi spostare", "Vuoi la camera fronte mare: qui non ce ne sono, solo uno scorcio dalle Deluxe", "Vieni a maggio o in bassa stagione aspettandoti tutto aperto: piscina, bar sul tetto e Garden sono stagionali"]
+  "si": [
+   "Famiglie con ragazzi dagli 8 ai 14 anni: piscina, spiaggia a due passi, SUP e kayak",
+   "Persone sopra i 60: tutto nello stesso posto, ristorante in casa, serate a tema da metà giugno a metà settembre",
+   "Coppie: spa solo adulti, piscina sul tetto, cena al tramonto da Aqua",
+   "Chi vuole la vacanza risolta: spiaggia, piscina, spa, cena e parcheggio senza riprendere la macchina"
+  ],
+  "no": [
+   "Viaggi con il cane: non accettano animali",
+   "Cerchi la vita serale sotto casa: il centro è a 2 km, ti devi spostare",
+   "Vuoi la camera fronte mare: qui non ce ne sono, solo uno scorcio dalle Deluxe",
+   "Vieni a maggio o in bassa stagione aspettandoti tutto aperto: piscina, bar sul tetto e Garden sono stagionali"
+  ]
  },
  "dintorni_claim": "Porto Cesareo e l'area marina protetta. Il resto sta a un giro di macchina.",
  "dintorni": [
-  {"nome": "Lido Le Dune", "dist": "50 m, attraversi la strada"},
-  {"nome": "Centro di Porto Cesareo", "dist": "2 km, navetta a 100 m", "href": "salento/porto-cesareo/"},
-  {"nome": "Torre Lapillo", "dist": "7 km", "href": "salento/torre-lapillo/"},
-  {"nome": "Punta Prosciutto", "dist": "14 km", "href": "salento/punta-prosciutto/"},
-  {"nome": "Porto Selvaggio", "dist": "10 km", "href": "spiagge/porto-selvaggio/"},
-  {"nome": "Nardò", "dist": "14 km", "href": "salento/nardo/"},
-  {"nome": "Lecce", "dist": "28 km", "href": "salento/lecce/"},
-  {"nome": "Gallipoli", "dist": "30 km", "href": "salento/gallipoli/"}
+  {
+   "nome": "Lido Le Dune",
+   "dist": "50 m, attraversi la strada"
+  },
+  {
+   "nome": "Centro di Porto Cesareo",
+   "dist": "2 km, navetta a 100 m",
+   "href": "salento/porto-cesareo/"
+  },
+  {
+   "nome": "Torre Lapillo",
+   "dist": "7 km",
+   "href": "salento/torre-lapillo/"
+  },
+  {
+   "nome": "Punta Prosciutto",
+   "dist": "14 km",
+   "href": "salento/punta-prosciutto/"
+  },
+  {
+   "nome": "Porto Selvaggio",
+   "dist": "10 km",
+   "href": "spiagge/porto-selvaggio/"
+  },
+  {
+   "nome": "Nardò",
+   "dist": "14 km",
+   "href": "salento/nardo/"
+  },
+  {
+   "nome": "Lecce",
+   "dist": "28 km",
+   "href": "salento/lecce/"
+  },
+  {
+   "nome": "Gallipoli",
+   "dist": "30 km",
+   "href": "salento/gallipoli/"
+  }
  ],
  "faq": [
-  ["Com'è la spiaggia?", "È il Lido Le Dune, la spiaggia della struttura: sabbia bianca a meno di tre minuti, si attraversa la strada. Ombrellone e due lettini sono a parte: 30 € al giorno a giugno e settembre, 35 a luglio, 40 ad agosto, dalla seconda alla quinta fila. Prima fila su richiesta con 110 € in più a settimana."],
-  ["E il parcheggio?", "Gratuito, in struttura, anche in garage. C'è la ricarica per le auto elettriche."],
-  ["Posso portare il cane?", "No, qui non accettano animali. Se viaggi con il cane ti indichiamo noi le strutture di Porto Cesareo che li accolgono."],
-  ["Quando è aperto?", "Tutto l'anno. Piscina, bar sul tetto e Garden sono stagionali; le serate a tema vanno dal 15 giugno al 15 settembre."],
-  ["C'è un soggiorno minimo?", "A luglio e agosto una settimana, con arrivo libero. Negli altri mesi chiedi pure anche per pochi giorni."],
-  ["La spa è compresa?", "Il centro benessere è per adulti, su prenotazione. Se è compreso nel prezzo o a parte chiedilo nella richiesta: dipende dalla formula."],
-  ["La richiesta mi impegna?", "No. È gratis e senza impegno: ti risponde la struttura, di solito entro 4 ore, poi decidi tu."]
+  [
+   "Com'è la spiaggia?",
+   "È il Lido Le Dune, la spiaggia della struttura: sabbia bianca a meno di tre minuti, si attraversa la strada. Ombrellone e due lettini sono a parte: 30 € al giorno a giugno e settembre, 35 a luglio, 40 ad agosto, dalla seconda alla quinta fila. Prima fila su richiesta con 110 € in più a settimana."
+  ],
+  [
+   "E il parcheggio?",
+   "Gratuito, in struttura, anche in garage. C'è la ricarica per le auto elettriche."
+  ],
+  [
+   "Posso portare il cane?",
+   "No, qui non accettano animali. Se viaggi con il cane ti indichiamo noi le strutture di Porto Cesareo che li accolgono."
+  ],
+  [
+   "Quando è aperto?",
+   "Tutto l'anno. Piscina, bar sul tetto e Garden sono stagionali; le serate a tema vanno dal 15 giugno al 15 settembre."
+  ],
+  [
+   "C'è un soggiorno minimo?",
+   "A luglio e agosto una settimana, con arrivo libero. Negli altri mesi chiedi pure anche per pochi giorni."
+  ],
+  [
+   "La spa è compresa?",
+   "Il centro benessere è per adulti, su prenotazione. Se è compreso nel prezzo o a parte chiedilo nella richiesta: dipende dalla formula."
+  ],
+  [
+   "La richiesta mi impegna?",
+   "No. È gratis e senza impegno: ti risponde la struttura, di solito entro 4 ore, poi decidi tu."
+  ]
  ],
  "fonti_testo": "Dal questionario compilato dall'hotel a dicembre 2026, dal suo sito e dalle recensioni pubbliche su Booking e Tripadvisor. Non ci abbiamo dormito: te lo diciamo.",
- "da_confermare": ["il voto Google", "se la spa è compresa o a pagamento", "se la mezza pensione d'estate è obbligatoria (un portale lo dice, il sito no)", "il prezzo di luglio", "le distanze dal centro"],
+ "da_confermare": [
+  "il voto Google",
+  "se la spa è compresa o a pagamento",
+  "se la mezza pensione d'estate è obbligatoria (un portale lo dice, il sito no)",
+  "il prezzo di luglio",
+  "le distanze dal centro"
+ ],
  "foto": [
-  {"src": "foto/1.jpg", "alt": "La spiaggia del Lido Le Dune"},
-  {"src": "foto/2.jpg", "alt": "La piscina panoramica sul tetto"},
-  {"src": "foto/3.jpg", "alt": "La Suite con la vasca idromassaggio"},
-  {"src": "foto/4.jpg", "alt": "Camera Deluxe"},
-  {"src": "foto/5.jpg", "alt": "Camera Superior"},
-  {"src": "foto/6.jpg", "alt": "Il ristorante Aqua sulla spiaggia"},
-  {"src": "foto/7.jpg", "alt": "Il centro benessere BeautyLife"},
-  {"src": "foto/8.jpg", "alt": "Il Garden, il ristorante estivo all'aperto"}
+  {
+   "src": "foto/1.jpg",
+   "alt": "La spiaggia del Lido Le Dune"
+  },
+  {
+   "src": "foto/2.jpg",
+   "alt": "La piscina panoramica sul tetto"
+  },
+  {
+   "src": "foto/3.jpg",
+   "alt": "La Suite con la vasca idromassaggio"
+  },
+  {
+   "src": "foto/4.jpg",
+   "alt": "Camera Deluxe"
+  },
+  {
+   "src": "foto/5.jpg",
+   "alt": "Camera Superior"
+  },
+  {
+   "src": "foto/6.jpg",
+   "alt": "Il ristorante Aqua sulla spiaggia"
+  },
+  {
+   "src": "foto/7.jpg",
+   "alt": "Il centro benessere BeautyLife"
+  },
+  {
+   "src": "foto/8.jpg",
+   "alt": "Il Garden, il ristorante estivo all'aperto"
+  }
  ]
 }

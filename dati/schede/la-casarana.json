@@ -12,7 +12,11 @@
  "claim": "Ventidue ettari di pineta, una spa vera e l'animazione che non ti insegue. Il mare a dieci minuti.",
  "lead": "Resort 4 stelle in una pineta di 22 ettari sui terreni di una masseria del Seicento, tra Presicce e Lido Marini: villini bianchi intorno alla piscina, Spa Ibiscus, due ristoranti, miniclub e navetta per la spiaggia convenzionata. Il mare non è a piedi.",
  "n_camere": null,
- "tre_motivi": ["La Spa Ibiscus, con la piscina riscaldata coperta", "L'animazione che le recensioni chiamano non invadente", "Camere, suite comunicanti e appartamenti con cucina nella stessa pineta"],
+ "tre_motivi": [
+  "La Spa Ibiscus, con la piscina riscaldata coperta",
+  "L'animazione che le recensioni chiamano non invadente",
+  "Camere, suite comunicanti e appartamenti con cucina nella stessa pineta"
+ ],
  "descrizione": [
   "La Casarana sta in una pineta di 22 ettari sulla strada tra Presicce e Lido Marini, dove c'era una masseria del Seicento. I villini bianchi stanno intorno alla piscina grande; a parte c'è la Spa Ibiscus con la piscina riscaldata coperta, l'idromassaggio, sauna, bagno turco e percorso Kneipp. Si è chiamata a lungo Resort & Spa, ora Wellness Eco Resort.",
   "È il posto di chi vuole la vacanza organizzata ma non chiassosa: animazione, spettacoli serali, musica dal vivo e miniclub, ma, scrivono gli ospiti, senza che nessuno ti insegua. Due ristoranti, Zefiro ed Etesio, con cucina salentina e uno chef, Sergio, che le recensioni nominano per nome.",
@@ -21,96 +25,332 @@
  "consiglio": "Qui si sta bene in struttura, ma intorno c'è il meglio dello Ionio basso: Pescoluse e le Maldive del Salento a un quarto d'ora, Torre Vado e Leuca a venti minuti, Gallipoli a mezz'ora. La spa d'inverno apre nei weekend su prenotazione: è un'idea anche fuori stagione.",
  "fatti_titolo": "Mare, parcheggio e le altre cose che chiedono tutti prima di prenotare",
  "fatti": [
-  ["Il mare", "Non a piedi. La spiaggia libera di Lido Marini è a 3-4 km in auto; il lido convenzionato Bora Bora, con tariffe scontate, è a 8 km con la navetta gratuita del resort."],
-  ["Il parcheggio", "Privato e gratuito in struttura, con la ricarica per le auto elettriche. Gli appartamenti hanno il posto auto riservato."],
-  ["La tessera club", "Obbligatoria dai 14 anni: copre piscina, sport, animazione e miniclub. Il costo non è pubblicato, chiedilo nella richiesta."],
-  ["Il centro", "Presicce è a circa 9 km, Lido Marini a 4. In pratica si vive dentro il resort e si esce in macchina."],
-  ["Il cane", "Dubbio: il sito mostra una Dog Spa, un portale dice animali non ammessi, altri su richiesta e piccola taglia. Chiedilo prima."],
-  ["Accessibilità", "Camere accessibili. Villini al piano terra."]
+  [
+   "Il mare",
+   "Non a piedi. La spiaggia libera di Lido Marini è a 3-4 km in auto; il lido convenzionato Bora Bora, con tariffe scontate, è a 8 km con la navetta gratuita del resort."
+  ],
+  [
+   "Il parcheggio",
+   "Privato e gratuito in struttura, con la ricarica per le auto elettriche. Gli appartamenti hanno il posto auto riservato."
+  ],
+  [
+   "La tessera club",
+   "Obbligatoria dai 14 anni: copre piscina, sport, animazione e miniclub. Il costo non è pubblicato, chiedilo nella richiesta."
+  ],
+  [
+   "Il centro",
+   "Presicce è a circa 9 km, Lido Marini a 4. In pratica si vive dentro il resort e si esce in macchina."
+  ],
+  [
+   "Il cane",
+   "Dubbio: il sito mostra una Dog Spa, un portale dice animali non ammessi, altri su richiesta e piccola taglia. Chiedilo prima."
+  ],
+  [
+   "Accessibilità",
+   "Camere accessibili. Villini al piano terra."
+  ]
  ],
  "camere_intro": "Dalle camere nel corpo centrale agli appartamenti tra i pini. Aria condizionata, smart TV e Wi-Fi ovunque; nelle Deluxe e nelle suite l'app concierge.",
  "camere": [
-  {"nome": "Camera Standard e Superior", "persone": 3, "vista": "pineta o piscina", "testo": "La Standard al primo piano del corpo centrale, per una coppia o con un neonato. La Superior aggiunge il letto singolo e il balcone; alcune sono accessibili.", "foto": "foto/4.webp"},
-  {"nome": "Camera Deluxe", "mq": "32-45", "persone": 4, "vista": "piscina o pineta", "testo": "Matrimoniale più divano letto matrimoniale, balcone, TV da 40 pollici. Per quattro senza camera separata.", "foto": "foto/4.webp"},
-  {"nome": "Suite familiare", "mq": "42-50", "persone": 4, "vista": "pineta o piscina", "testo": "Matrimoniale più la camera comunicante con uno o due letti singoli, due TV e la PlayStation. La versione vista piscina da 50 mq ospita quattro adulti.", "foto": "foto/5.webp"},
-  {"nome": "Appartamenti Pool Zone e Quiet Zone", "mq": 60, "persone": 6, "vista": "zona piscina o pineta, piano terra", "testo": "Bilocali vicino alla piscina per 2-4, trilocali nel giardino per 4-6 con la cameretta a castello e il pergolato. Terrazzino, posto auto, angolo cottura su richiesta con supplemento.", "foto": "foto/7.webp"}
+  {
+   "nome": "Camera Standard e Superior",
+   "persone": 3,
+   "vista": "pineta o piscina",
+   "testo": "La Standard al primo piano del corpo centrale, per una coppia o con un neonato. La Superior aggiunge il letto singolo e il balcone; alcune sono accessibili.",
+   "foto": "foto/4.webp"
+  },
+  {
+   "nome": "Camera Deluxe",
+   "mq": "32-45",
+   "persone": 4,
+   "vista": "piscina o pineta",
+   "testo": "Matrimoniale più divano letto matrimoniale, balcone, TV da 40 pollici. Per quattro senza camera separata.",
+   "foto": "foto/4.webp"
+  },
+  {
+   "nome": "Suite familiare",
+   "mq": "42-50",
+   "persone": 4,
+   "vista": "pineta o piscina",
+   "testo": "Matrimoniale più la camera comunicante con uno o due letti singoli, due TV e la PlayStation. La versione vista piscina da 50 mq ospita quattro adulti.",
+   "foto": "foto/5.webp"
+  },
+  {
+   "nome": "Appartamenti Pool Zone e Quiet Zone",
+   "mq": 60,
+   "persone": 6,
+   "vista": "zona piscina o pineta, piano terra",
+   "testo": "Bilocali vicino alla piscina per 2-4, trilocali nel giardino per 4-6 con la cameretta a castello e il pergolato. Terrazzino, posto auto, angolo cottura su richiesta con supplemento.",
+   "foto": "foto/7.webp"
+  }
  ],
  "servizi": {
-  "hotel": ["Piscina esterna con lettini e ombrelloni", "Spa Ibiscus: piscina riscaldata coperta, idromassaggio, sauna, bagno turco, Kneipp, docce emozionali, sala del sale (a pagamento)", "Ristoranti Zefiro ed Etesio e bar a bordo piscina", "Spiaggia convenzionata (Lido Bora Bora) con navetta gratuita", "Parcheggio gratuito e ricarica auto elettriche", "Palestra Technogym e percorso fitness di 2 km in pineta", "Animazione, spettacoli serali, musica dal vivo", "Campo da pallavolo e calcetto illuminato", "Biciclette", "Navetta aeroportuale a pagamento", "Camere accessibili"],
-  "camera": ["Aria condizionata", "Smart TV", "Wi-Fi", "Minifrigo", "Balcone o terrazzino (dalla Superior in su)"],
-  "bimbi": ["Miniclub", "Area giochi in pineta", "Sala PlayStation, calcio balilla, ping pong", "Suite con camera comunicante", "Appartamenti con letti a castello", "Menù per bambini e opzioni senza glutine"],
-  "benessere": ["Piscina riscaldata coperta", "Idromassaggio", "Sauna e bagno turco", "Percorso Kneipp", "Massaggi e pacchetti di coppia", "Aperta anche d'inverno nei weekend, su prenotazione"]
+  "hotel": [
+   "Piscina esterna con lettini e ombrelloni",
+   "Spa Ibiscus: piscina riscaldata coperta, idromassaggio, sauna, bagno turco, Kneipp, docce emozionali, sala del sale (a pagamento)",
+   "Ristoranti Zefiro ed Etesio e bar a bordo piscina",
+   "Spiaggia convenzionata (Lido Bora Bora) con navetta gratuita",
+   "Parcheggio gratuito e ricarica auto elettriche",
+   "Palestra Technogym e percorso fitness di 2 km in pineta",
+   "Animazione, spettacoli serali, musica dal vivo",
+   "Campo da pallavolo e calcetto illuminato",
+   "Biciclette",
+   "Navetta aeroportuale a pagamento",
+   "Camere accessibili"
+  ],
+  "camera": [
+   "Aria condizionata",
+   "Smart TV",
+   "Wi-Fi",
+   "Minifrigo",
+   "Balcone o terrazzino (dalla Superior in su)"
+  ],
+  "bimbi": [
+   "Miniclub",
+   "Area giochi in pineta",
+   "Sala PlayStation, calcio balilla, ping pong",
+   "Suite con camera comunicante",
+   "Appartamenti con letti a castello",
+   "Menù per bambini e opzioni senza glutine"
+  ],
+  "benessere": [
+   "Piscina riscaldata coperta",
+   "Idromassaggio",
+   "Sauna e bagno turco",
+   "Percorso Kneipp",
+   "Massaggi e pacchetti di coppia",
+   "Aperta anche d'inverno nei weekend, su prenotazione"
+  ]
  },
- "trattamenti": ["Mezza pensione", "Pernottamento e colazione", "Pensione completa"],
+ "trattamenti": [
+  "Mezza pensione",
+  "Pernottamento e colazione",
+  "Pensione completa"
+ ],
  "tavola": {
   "testo": [
    "Colazione a buffet, con opzioni senza glutine. Il ristorante Zefiro fa colazione, pranzo e cena con cucina salentina e un'impronta family; Etesio è quello della cena, con l'atmosfera più romantica. Lo chef Sergio è citato per nome in molte recensioni.",
    "In mezza pensione acqua, vino e birra sono compresi a cena. Attenzione alla bassa stagione: a settembre una recensione racconta una scelta ridotta, due primi e due secondi. Chiedi com'è il menù nel periodo in cui vieni."
   ],
-  "fatti": [["Colazione", "Buffet, anche senza glutine"], ["Mezza pensione", "Cena con acqua, vino e birra inclusi"], ["Ristoranti", "Zefiro (family) ed Etesio (cena romantica)"], ["Bambini", "Menù dedicato"]]
+  "fatti": [
+   [
+    "Colazione",
+    "Buffet, anche senza glutine"
+   ],
+   [
+    "Mezza pensione",
+    "Cena con acqua, vino e birra inclusi"
+   ],
+   [
+    "Ristoranti",
+    "Zefiro (family) ed Etesio (cena romantica)"
+   ],
+   [
+    "Bambini",
+    "Menù dedicato"
+   ]
+  ]
  },
  "prezzi": {
   "da": 150,
   "da_unita": "a camera a notte",
   "da_nota": "Fascia bassa vista sui portali, da confermare",
   "nota": "Il resort non ha ancora compilato il nostro questionario: questi sono prezzi visti sui portali a dicembre 2026, in doppia. Sul sito c'è solo il preventivo su richiesta. Quello vero te lo dice la struttura, sulle tue date.",
-  "righe": [["Bassa stagione", "da circa 150 €"], ["Alta stagione", "da circa 200 €"], ["Tessera club", "obbligatoria dai 14 anni, costo da chiedere"], ["Pacchetti spa", "70 - 190 € a coppia"]],
+  "righe": [
+   [
+    "Bassa stagione",
+    "da circa 150 €"
+   ],
+   [
+    "Alta stagione",
+    "da circa 200 €"
+   ],
+   [
+    "Tessera club",
+    "obbligatoria dai 14 anni, costo da chiedere"
+   ],
+   [
+    "Pacchetti spa",
+    "70 - 190 € a coppia"
+   ]
+  ],
   "condizioni": "Prenotando diretto, chiedi se c'è una condizione migliore: spesso c'è."
  },
  "recensioni": {
   "data": "19 dicembre 2026",
-  "google": {"voto": "4,4", "numero": 874},
-  "booking": {"voto": "8,3", "numero": 131},
-  "tripadvisor": {"voto": "4,4", "numero": 1616},
+  "google": {
+   "voto": "4,4",
+   "numero": 874
+  },
+  "booking": {
+   "voto": "8,3",
+   "numero": 131
+  },
+  "tripadvisor": {
+   "voto": "4,4",
+   "numero": 1616
+  },
   "nota": "Letto per te su Google, Booking e Tripadvisor, dove è il primo dei 4 hotel di Presicce e ha il Travellers' Choice 2026. Voti al 19 dicembre 2026.",
   "frase": "Struttura ben curata e confortevole, mare stupendo e posizione ottima per raggiungere le tante spiagge.",
   "frase_fonte": "la somma di quello che scrivono",
   "temi_positivi": [
-   {"tema": "Lo staff", "cit": "Sempre disponibile e professionale.", "fonte": "Tripadvisor, ottobre 2026"},
-   {"tema": "La cucina di Sergio", "cit": "La cucina di Sergio è stata davvero ma davvero buona.", "fonte": "Booking.com"},
-   {"tema": "La spa", "cit": "Spa superlativa, completa, vera e propria oasi di relax.", "fonte": "Tripadvisor, settembre 2026"},
-   {"tema": "Camere e piscina", "cit": "Camere pulite, spaziose e complete di tutto, piscina bella e pulita.", "fonte": "Booking.com"},
-   {"tema": "L'animazione", "cit": "Animazione super, non invadente.", "fonte": "Tripadvisor, ottobre 2026"}
+   {
+    "tema": "Lo staff",
+    "cit": "Sempre disponibile e professionale.",
+    "fonte": "Tripadvisor, ottobre 2026"
+   },
+   {
+    "tema": "La cucina di Sergio",
+    "cit": "La cucina di Sergio è stata davvero ma davvero buona.",
+    "fonte": "Booking.com"
+   },
+   {
+    "tema": "La spa",
+    "cit": "Spa superlativa, completa, vera e propria oasi di relax.",
+    "fonte": "Tripadvisor, settembre 2026"
+   },
+   {
+    "tema": "Camere e piscina",
+    "cit": "Camere pulite, spaziose e complete di tutto, piscina bella e pulita.",
+    "fonte": "Booking.com"
+   },
+   {
+    "tema": "L'animazione",
+    "cit": "Animazione super, non invadente.",
+    "fonte": "Tripadvisor, ottobre 2026"
+   }
   ],
-  "temi_negativi": [
-   {"tema": "La mezza pensione a settembre", "cit": "Mezza pensione a settembre meglio evitare.", "fonte": "Tripadvisor, settembre 2026"},
-   {"tema": "Il rapporto qualità-prezzo", "cit": "Il valore del resort è messo in discussione dagli alti costi.", "fonte": "Tripadvisor, riepilogo"},
-   {"tema": "Il mare lontano e il cambio di gestione", "cit": "Il ristorante molto meglio prima.", "fonte": "Tripadvisor, settembre 2026"}
+  "da_sapere": [
+   "In bassa stagione la mezza pensione ha meno scelta: a settembre qualche ospite l'ha trovata ridotta. Chiedi com'è il menù nel periodo in cui vieni.",
+   "Non è un resort economico, e la tessera club dai 14 anni si aggiunge: fatti dire il totale prima di decidere.",
+   "Il mare non è a piedi: 3-4 km la spiaggia libera, 8 il lido convenzionato con la navetta. Qui si viene per la pineta, la spa e la piscina."
   ]
  },
  "per_chi": {
-  "si": ["Famiglie con bambini: miniclub, giochi in pineta, suite comunicanti e appartamenti con letti a castello", "Coppie che vogliono la spa: piscina riscaldata, pacchetti di coppia, cena da Etesio", "Gruppi di amici: villini indipendenti, bar in piscina, serate", "Chi vuole la vacanza organizzata nel verde, con il mare come gita"],
-  "no": ["Vuoi la spiaggia a piedi: il mare è a 3-4 km, il lido convenzionato a 8 con la navetta", "Cerchi il silenzio assoluto: la sera c'è l'animazione", "Vieni in bassa stagione per la mezza pensione: qualche recensione la sconsiglia a settembre", "Viaggi con il cane: la regola non è chiara, chiedi prima"]
+  "si": [
+   "Famiglie con bambini: miniclub, giochi in pineta, suite comunicanti e appartamenti con letti a castello",
+   "Coppie che vogliono la spa: piscina riscaldata, pacchetti di coppia, cena da Etesio",
+   "Gruppi di amici: villini indipendenti, bar in piscina, serate",
+   "Chi vuole la vacanza organizzata nel verde, con il mare come gita"
+  ],
+  "no": [
+   "Vuoi la spiaggia a piedi: il mare è a 3-4 km, il lido convenzionato a 8 con la navetta",
+   "Cerchi il silenzio assoluto: la sera c'è l'animazione",
+   "Vieni in bassa stagione per la mezza pensione: qualche recensione la sconsiglia a settembre",
+   "Viaggi con il cane: la regola non è chiara, chiedi prima"
+  ]
  },
  "dintorni_claim": "Lo Ionio basso, da Pescoluse a Leuca. Il resto sta a un giro di macchina.",
  "dintorni": [
-  {"nome": "Lido Marini", "dist": "4 km", "href": "salento/lido-marini/"},
-  {"nome": "Torre Mozza", "dist": "7 km", "href": "salento/torre-mozza/"},
-  {"nome": "Pescoluse, le Maldive del Salento", "dist": "9 km", "href": "spiagge/pescoluse/"},
-  {"nome": "Torre Pali", "dist": "8 km", "href": "salento/torre-pali/"},
-  {"nome": "Torre Vado", "dist": "14 km", "href": "salento/torre-vado/"},
-  {"nome": "Santa Maria di Leuca", "dist": "20 km", "href": "salento/santa-maria-di-leuca/"},
-  {"nome": "Ugento", "dist": "9 km", "href": "salento/ugento/"},
-  {"nome": "Gallipoli", "dist": "35 km", "href": "salento/gallipoli/"}
+  {
+   "nome": "Lido Marini",
+   "dist": "4 km",
+   "href": "salento/lido-marini/"
+  },
+  {
+   "nome": "Torre Mozza",
+   "dist": "7 km",
+   "href": "salento/torre-mozza/"
+  },
+  {
+   "nome": "Pescoluse, le Maldive del Salento",
+   "dist": "9 km",
+   "href": "spiagge/pescoluse/"
+  },
+  {
+   "nome": "Torre Pali",
+   "dist": "8 km",
+   "href": "salento/torre-pali/"
+  },
+  {
+   "nome": "Torre Vado",
+   "dist": "14 km",
+   "href": "salento/torre-vado/"
+  },
+  {
+   "nome": "Santa Maria di Leuca",
+   "dist": "20 km",
+   "href": "salento/santa-maria-di-leuca/"
+  },
+  {
+   "nome": "Ugento",
+   "dist": "9 km",
+   "href": "salento/ugento/"
+  },
+  {
+   "nome": "Gallipoli",
+   "dist": "35 km",
+   "href": "salento/gallipoli/"
+  }
  ],
  "faq": [
-  ["Quanto dista il mare?", "Non è a piedi. La spiaggia libera di Lido Marini è a 3-4 km; il lido convenzionato Bora Bora, con tariffe scontate, a 8 km con la navetta gratuita del resort. Le spiagge più belle dello Ionio basso sono tutte entro 20 minuti."],
-  ["Cos'è la tessera club?", "Una quota obbligatoria dai 14 anni che copre piscina, sport, animazione e miniclub. Il costo non è pubblicato: chiedilo nella richiesta."],
-  ["Posso portare il cane?", "Non è chiaro: il sito mostra una Dog Spa, un portale dice no, altri su richiesta e piccola taglia. Scrivilo nella richiesta e fattelo dire da loro."],
-  ["Quando è aperto?", "D'estate, indicativamente da maggio o giugno a settembre; il sito non lo dichiara. La spa apre anche d'inverno nei weekend su prenotazione. Te lo conferma la struttura."],
-  ["La spa è compresa?", "No, è a pagamento, con pacchetti da 70 a 190 € a coppia. La piscina esterna è compresa nella tessera club."],
-  ["La richiesta mi impegna?", "No. È gratis e senza impegno: ti risponde la struttura, poi decidi tu."]
+  [
+   "Quanto dista il mare?",
+   "Non è a piedi. La spiaggia libera di Lido Marini è a 3-4 km; il lido convenzionato Bora Bora, con tariffe scontate, a 8 km con la navetta gratuita del resort. Le spiagge più belle dello Ionio basso sono tutte entro 20 minuti."
+  ],
+  [
+   "Cos'è la tessera club?",
+   "Una quota obbligatoria dai 14 anni che copre piscina, sport, animazione e miniclub. Il costo non è pubblicato: chiedilo nella richiesta."
+  ],
+  [
+   "Posso portare il cane?",
+   "Non è chiaro: il sito mostra una Dog Spa, un portale dice no, altri su richiesta e piccola taglia. Scrivilo nella richiesta e fattelo dire da loro."
+  ],
+  [
+   "Quando è aperto?",
+   "D'estate, indicativamente da maggio o giugno a settembre; il sito non lo dichiara. La spa apre anche d'inverno nei weekend su prenotazione. Te lo conferma la struttura."
+  ],
+  [
+   "La spa è compresa?",
+   "No, è a pagamento, con pacchetti da 70 a 190 € a coppia. La piscina esterna è compresa nella tessera club."
+  ],
+  [
+   "La richiesta mi impegna?",
+   "No. È gratis e senza impegno: ti risponde la struttura, poi decidi tu."
+  ]
  ],
  "fonti_testo": "Dal sito del resort e dalle recensioni pubbliche su Google, Booking e Tripadvisor. Il resort non ha ancora compilato il nostro questionario: quando lo fa, aggiorniamo. Non ci abbiamo dormito: te lo diciamo.",
- "da_confermare": ["il periodo di apertura", "il numero di camere", "la regola sugli animali", "il costo della tessera club", "le fasce di prezzo per stagione", "quale ristorante serve la mezza pensione", "il tempo medio di risposta"],
+ "da_confermare": [
+  "il periodo di apertura",
+  "il numero di camere",
+  "la regola sugli animali",
+  "il costo della tessera club",
+  "le fasce di prezzo per stagione",
+  "quale ristorante serve la mezza pensione",
+  "il tempo medio di risposta"
+ ],
  "foto": [
-  {"src": "foto/1.webp", "alt": "La Casarana vista dall'alto, nella pineta"},
-  {"src": "foto/2.webp", "alt": "La piscina con lettini e ombrelloni"},
-  {"src": "foto/3.webp", "alt": "I villini intorno alla piscina"},
-  {"src": "foto/4.webp", "alt": "Una camera Deluxe con il salottino"},
-  {"src": "foto/5.webp", "alt": "La camera dei ragazzi in una suite familiare"},
-  {"src": "foto/6.webp", "alt": "La Spa Ibiscus, il percorso acqua"},
-  {"src": "foto/7.webp", "alt": "Il pergolato di un appartamento Quiet Zone"},
-  {"src": "foto/8.webp", "alt": "Il parco giochi nella pineta"}
+  {
+   "src": "foto/1.webp",
+   "alt": "La Casarana vista dall'alto, nella pineta"
+  },
+  {
+   "src": "foto/2.webp",
+   "alt": "La piscina con lettini e ombrelloni"
+  },
+  {
+   "src": "foto/3.webp",
+   "alt": "I villini intorno alla piscina"
+  },
+  {
+   "src": "foto/4.webp",
+   "alt": "Una camera Deluxe con il salottino"
+  },
+  {
+   "src": "foto/5.webp",
+   "alt": "La camera dei ragazzi in una suite familiare"
+  },
+  {
+   "src": "foto/6.webp",
+   "alt": "La Spa Ibiscus, il percorso acqua"
+  },
+  {
+   "src": "foto/7.webp",
+   "alt": "Il pergolato di un appartamento Quiet Zone"
+  },
+  {
+   "src": "foto/8.webp",
+   "alt": "Il parco giochi nella pineta"
+  }
  ]
 }
