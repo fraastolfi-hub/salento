@@ -127,7 +127,7 @@ MESI_RE = re.compile(r"^(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agos
 AB3 = {"gennaio": "Gen", "febbraio": "Feb", "marzo": "Mar", "aprile": "Apr", "maggio": "Mag", "giugno": "Giu", "luglio": "Lug", "agosto": "Ago", "settembre": "Set", "ottobre": "Ott", "novembre": "Nov", "dicembre": "Dic", "bassa stagione": "Bassa", "alta stagione": "Alta"}
 
 def _num(s):
-    n = [int(x) for x in re.findall(r"\d+", s.replace(".", ""))]
+    n = [int(x) for x in re.findall(r"\d+", s.replace(".", "").lstrip("~ "))]
     low = s.lower()
     if not n:
         return None
@@ -152,12 +152,16 @@ def fasce(pr):
             cols.append(f'<div class="h-fascia vuota"><i><b>?</b></i><span class="v">{e(b)}</span><span class="m">{lab}</span></div>')
             continue
         lo, hi = v
+        stima = b.strip().startswith("~")
         aperta = hi is None
         hi = hi if hi is not None else mx
         txt = f"{lo}+ €" if aperta else (f"{lo} €" if lo == hi else f"{lo}-{hi} €")
-        cols.append(f'<div class="h-fascia{" aperta" if aperta else ""}" style="--lo:{lo/mx*100:.1f}%;--h:{max((hi-lo)/mx*100,7):.1f}%"><i><b></b></i><span class="v">{txt}</span><span class="m">{lab}</span></div>')
+        if stima:
+            txt = f"~{txt}<small>stima</small>"
+        cols.append(f'<div class="h-fascia{" aperta" if aperta else ""}{" stima" if stima else ""}" style="--lo:{lo/mx*100:.1f}%;--h:{max((hi-lo)/mx*100,7):.1f}%"><i><b></b></i><span class="v">{txt}</span><span class="m">{lab}</span></div>')
     chips = f'<ul class="h-extra">{"".join(f"<li><b>{e(a)}</b> {e(b)}</li>" for a, b in altre)}</ul>' if altre else ""
-    return f'<div class="h-fasce" role="img" aria-label="Fasce di prezzo per mese: {e("; ".join(f"{a} {b}" for a, b in mesi))}">{"".join(cols)}</div>{chips}'
+    leg = '<p class="h-stima-nota">I mesi con ~ sono una nostra stima, fatta sui mesi vicini: il prezzo vero te lo dà la struttura.</p>' if any(b.strip().startswith("~") for _, b in mesi) else ""
+    return f'<div class="h-fasce" role="img" aria-label="Fasce di prezzo per mese: {e("; ".join(f"{a} {b}" for a, b in mesi))}">{"".join(cols)}</div>{chips}{leg}'
 
 def fatto(a, b):
     """Voce di 'spiaggia e parcheggio': la prima frase e' la risposta, in evidenza; il resto e' il dettaglio."""
@@ -314,11 +318,11 @@ def genera(d):
   function stop(){{fermo=true;c.classList.remove("h-richiama");}}
   f.addEventListener("focusin",stop);f.addEventListener("input",stop);f.addEventListener("change",stop);
   function batti(){{
-    if(fermo||n>=6||document.hidden)return;
+    if(fermo||n>=8||document.hidden)return;
     var r=c.getBoundingClientRect();
-    if(r.bottom>0&&r.top<innerHeight){{n++;c.classList.add("h-richiama");setTimeout(function(){{c.classList.remove("h-richiama");}},1500);}}
+    if(r.bottom>0&&r.top<innerHeight){{n++;c.classList.add("h-richiama");setTimeout(function(){{c.classList.remove("h-richiama");}},2100);}}
   }}
-  setTimeout(function(){{batti();setInterval(batti,14000);}},9000);
+  setTimeout(function(){{batti();setInterval(batti,10000);}},4000);
 }})();
 </script>
 '''
@@ -327,7 +331,7 @@ def genera(d):
     coda = g[g.index("\n</main>"):]
     testa = re.sub(r"<title>.*?</title>", f"<title>{e(nome)} · Salento.it</title>", testa)
     testa = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{e(d.get("lead") or nome)}">', testa)
-    testa = testa.replace("pagine.css?v=20261107l", "pagine.css?v=20261219i")
+    testa = testa.replace("pagine.css?v=20261107l", "pagine.css?v=20261219k")
     # il menu nel guscio è già giusto; i link del percorso dentro al menu restano relativi a hotel/<slug>/
     out = B + f"hotel/{slug}/index.html"
     os.makedirs(os.path.dirname(out), exist_ok=True)

@@ -908,19 +908,25 @@ body.barra-sempre footer{padding-bottom:88px}
 .h-fascia.vuota i b{position:absolute;inset:0;height:auto;display:grid;place-items:center;background:transparent;box-shadow:none;font-size:1.3rem;color:var(--muted);font-weight:800}
 .h-fascia .v{font-size:.92rem;font-weight:800;color:var(--navy);white-space:nowrap}
 .h-fascia.vuota .v{font-weight:600;color:var(--muted);font-size:.82rem}
+.h-fascia.stima i b{background:repeating-linear-gradient(135deg,var(--sun) 0 5px,rgba(240,209,32,.45) 5px 10px);box-shadow:none}
+.h-fascia .v small{display:block;font-size:.66rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;line-height:1.2}
+.h-stima-nota{margin:10px 0 0;font-size:.85rem;color:var(--muted)}
 .h-fascia .m{font-size:.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .h-extra{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0}
 .h-extra li{padding:7px 12px;border-radius:999px;background:var(--white);border:1px solid var(--line);font-size:.88rem;color:var(--ink)}
 .h-extra li b{color:var(--muted);font-weight:700;margin-right:4px}
 .h-battuta{margin:16px 0 0;font-size:1.05rem;font-weight:600;color:var(--navy)}
-@media (max-width:600px){.h-fasce{gap:6px;padding:14px 10px 10px}.h-fascia i{height:110px}.h-fascia .v{font-size:.72rem}.h-fascia .m{font-size:.68rem}}
+@media (max-width:600px){.h-fasce{gap:6px;padding:14px 10px 10px}.h-fascia i{height:110px}.h-fascia .v{font-size:.72rem}.h-fascia.stima i b{background:repeating-linear-gradient(135deg,var(--sun) 0 5px,rgba(240,209,32,.45) 5px 10px);box-shadow:none}
+.h-fascia .v small{display:block;font-size:.66rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;line-height:1.2}
+.h-stima-nota{margin:10px 0 0;font-size:.85rem;color:var(--muted)}
+.h-fascia .m{font-size:.68rem}}
 .h-prezzi-nota{margin-top:12px;font-size:.92rem;color:var(--muted)}
 .h-fonti p{color:var(--muted);font-size:.94rem;max-width:72ch}
 @media (max-width:600px){.h-fatti,.h-dintorni ul{grid-template-columns:minmax(0,1fr)}}
 
 /* richiamo periodico della card di richiesta (schede_vere): solo bordo e ombra, si ferma al primo tocco */
-@keyframes h-richiama{0%{box-shadow:0 0 0 0 rgba(224,21,50,.0)}30%{box-shadow:0 0 0 6px rgba(224,21,50,.22)}100%{box-shadow:0 0 0 0 rgba(224,21,50,0)}}
-@keyframes h-richiama-btn{0%,100%{background:var(--red)}40%{background:var(--red-d)}}
-.h-card.h-richiama{animation:h-richiama 1.4s ease-out 1}
-.h-card.h-richiama #sendBtn,.h-card.h-richiama .btn-red,.h-card.h-richiama button[type=submit]{animation:h-richiama-btn 1.4s ease-in-out 1}
+@keyframes h-richiama{0%{box-shadow:0 0 0 0 rgba(224,21,50,0),0 2px 32px rgba(0,0,0,.08)}20%{box-shadow:0 0 0 10px rgba(224,21,50,.45),0 10px 40px rgba(224,21,50,.25)}45%{box-shadow:0 0 0 2px rgba(224,21,50,.15),0 2px 32px rgba(0,0,0,.08)}65%{box-shadow:0 0 0 10px rgba(224,21,50,.45),0 10px 40px rgba(224,21,50,.25)}100%{box-shadow:0 0 0 0 rgba(224,21,50,0),0 2px 32px rgba(0,0,0,.08)}}
+@keyframes h-richiama-btn{0%,100%{background:var(--red);box-shadow:0 0 0 0 rgba(224,21,50,0)}20%,65%{background:var(--red-d);box-shadow:0 0 0 6px rgba(224,21,50,.35)}45%{background:var(--red);box-shadow:0 0 0 0 rgba(224,21,50,0)}}
+.h-card.h-richiama{animation:h-richiama 2s ease-in-out 1;border-color:var(--red)}
+.h-card.h-richiama #sendBtn,.h-card.h-richiama .btn-red,.h-card.h-richiama button[type=submit]{animation:h-richiama-btn 2s ease-in-out 1}
 @media (prefers-reduced-motion:reduce){.h-card.h-richiama,.h-card.h-richiama button{animation:none}}
