@@ -30,3 +30,10 @@ La home alternativa con Zì Cosimo (`home-zi-cosimo.html`) si ricrea da `index.h
 
 `demo.py` contiene dati dimostrativi inventati (Struttura Top, conversione, alcuni filtri, listini).
 Vanno sostituiti con quelli verificati. Questa cartella non viene pubblicata: vedi `netlify.toml`.
+
+## Schede hotel dai dati veri
+
+`python3 -I _generatore/schede_vere.py [slug]` legge `dati/schede/<slug>.json` (questionario della
+struttura + sito ufficiale + recensioni) e scrive `hotel/<slug>/index.html`, con le foto in
+`hotel/<slug>/foto/`. Usa come guscio la pagina di `hotel/hotel-picchio/` (menu e footer già fatti),
+quindi non serve `dest2.py` né `menu.py`. Non tocca altro. I campi `da_confermare` finiscono in pagina.

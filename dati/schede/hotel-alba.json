@@ -1,0 +1,116 @@
+{
+ "slug": "hotel-alba",
+ "nome": "Hotel Alba",
+ "stelle": 4,
+ "tipo": "Hotel",
+ "marina": "torre-lapillo",
+ "marina_nome": "Torre Lapillo",
+ "luogo": "Torre Lapillo, Porto Cesareo",
+ "costa": "Costa Ionica",
+ "indirizzo": "Via Magellano 17, 73010 Torre Lapillo (LE)",
+ "sito": "https://hotelalbatorrelapillo.com/",
+ "claim": "Ventidue camere, ventidue balconi sul mare. La torre sta lì davanti.",
+ "lead": "Hotel 4 stelle fronte mare a Torre Lapillo, tra Porto Cesareo e Punta Prosciutto: spiaggia davanti, centro a piedi, ristorante di pesce in casa e cani benvenuti.",
+ "n_camere": 22,
+ "n_camere_nota": "tutte con balcone sul mare",
+ "risposta": "Entro 4 ore",
+ "apertura": {"dal": "2027-05-01", "al": "2027-10-31"},
+ "tre_motivi": ["Fronte mare, con la torre davanti", "Torre Lapillo sta in mezzo: Porto Cesareo da una parte, Punta Prosciutto dall'altra", "Non è a gestione familiare, ma gli ospiti dicono che sembra"],
+ "descrizione": [
+  "L'Hotel Alba sta sul lungomare di Torre Lapillo, con la torre cinquecentesca davanti e l'acqua bassa dello Ionio sotto il balcone. Tutte le 22 camere guardano il mare: frontale o di scorcio, ma lo vedi da ogni camera. Ha quattro stelle, è aperto da maggio a fine ottobre, e il centro con bar, ristoranti e negozi è a meno di cinque minuti a piedi.",
+  "La spiaggia dell'hotel è lì davanti, con bagnino: piccola e con qualche scoglio, dicono le recensioni, mentre la lunga spiaggia di sabbia di Torre Lapillo comincia a 300 metri. Il ristorante fa cucina salentina di pesce e di carne, con pescato comprato ogni giorno, ed è aperto anche a chi non dorme qui.",
+  "Chi lo sceglie sono soprattutto coppie e famiglie. Chi ci torna parla del rapporto con il personale: l'hotel non è a gestione familiare, ma gli ospiti dicono che sembra."
+ ],
+ "consiglio": "Torre Lapillo è una base comoda per girare: Porto Cesareo e Punta Prosciutto a pochi minuti, Lecce in mezz'ora. Dall'hotel consigliano le gite in barca o in catamarano e il maneggio qui vicino. Ad agosto, nelle due settimane centrali, il parcheggio si fa fatica a trovarlo: arriva presto.",
+ "fatti_titolo": "Spiaggia e parcheggio: le due cose che chiedono tutti prima di prenotare",
+ "fatti": [
+  ["La spiaggia", "Davanti all'hotel, senza strade da attraversare. È la spiaggia della struttura, con bagnino. Piccola e con qualche scoglio: la grande spiaggia di sabbia di Torre Lapillo è a 300 metri."],
+  ["Ombrellone e lettini", "A pagamento: 25 € al giorno a giugno, luglio e settembre, 30 € ad agosto."],
+  ["Il parcheggio", "Scoperto e videosorvegliato, a 500 metri dall'hotel: 5 € al giorno in bassa stagione, 10 € in alta. Intorno ci sono anche parcheggi gratuiti, facili da trovare tranne nelle due settimane centrali di agosto."],
+  ["Il centro", "Bar, ristoranti e negozi a meno di 5 minuti a piedi. Senza auto si sta bene: hai tutto a piedi, e dall'hotel organizzano il transfer da aeroporti e stazioni."],
+  ["Il rumore", "Zona tranquilla, dice la struttura. Le camere sono insonorizzate."],
+  ["Accessibilità", "Ascensore, e una persona in sedia a rotelle può soggiornare. La quadrupla ha l'accesso per disabili."]
+ ],
+ "camere_intro": "Tutte con balcone o terrazzo, aria condizionata, frigobar, cassaforte, Wi-Fi, box doccia, smart TV e stendino sul balcone. Al massimo 4 persone per camera; culla a pagamento.",
+ "camere": [
+  {"nome": "Matrimoniale con balcone", "persone": 2, "vista": "vista mare frontale o parziale", "testo": "La camera base dell'hotel. Dodici in tutto: otto guardano il mare di fronte, quattro di scorcio. Le due Superior hanno in più la doccia idromassaggio.", "foto": "foto/4.jpg"},
+  {"nome": "Tripla", "persone": 3, "vista": "tutte fronte mare", "testo": "Quattro camere, tutte con il balcone sul mare. Per due adulti e un bambino, o tre amici che non litigano per il balcone.", "foto": "foto/6.jpg"},
+  {"nome": "Quadrupla", "persone": 4, "vista": "vista mare parziale", "testo": "Per le famiglie: due adulti e due ragazzi. Vista mare di scorcio, accesso per disabili. Non ci sono camere comunicanti.", "foto": "foto/5.jpg"}
+ ],
+ "servizi": {
+  "hotel": ["Reception 24 ore", "Bar", "Giardino", "Ristorante aperto anche agli esterni", "Spiaggia della struttura con bagnino", "Transfer da aeroporti e stazioni", "Ascensore", "Parcheggio videosorvegliato a 500 m, a pagamento", "Staff che parla inglese, francese e spagnolo"],
+  "camera": ["Balcone o terrazzo vista mare", "Insonorizzate", "Aria condizionata e riscaldamento", "Frigobar", "Cassaforte", "Wi-Fi", "Box doccia e set cortesia", "Smart TV", "Stendino sul balcone"],
+  "bimbi": ["Menù per bambini", "Seggioloni e pappe su richiesta", "Culla a pagamento", "Spiaggia con bagnino davanti all'hotel", "Wi-Fi che regge e spazi comuni per i ragazzi"]
+ },
+ "trattamenti": ["Pernottamento e colazione", "Mezza pensione", "Solo pernottamento"],
+ "tavola": {
+  "testo": [
+   "Colazione a buffet, dolce e salata, fino alle 10: torte, pasticciotti, focaccia e pizzette fatte in casa, pane fatto in casa, frutta dell'orto o di produttori vicini, formaggi e salumi locali, uova cucinate al momento. I dolci fatti in casa sono la cosa di cui parlano gli ospiti.",
+   "A cena cucina salentina di pesce e di carne, uno chef con la sua brigata, pescato comprato ogni giorno, pasta e pane fatti in casa, vini del territorio. In mezza pensione scegli tra un menù di carne e uno di pesce, combinabili: assaggio di antipasto, primo, secondo e contorno, acqua compresa. Si cena in sala, in una fascia di un'ora e mezza o due.",
+   "Il ristorante è aperto anche a chi non dorme qui: ci vengono per la posizione, con la torre davanti. A pranzo, di fronte all'hotel c'è un ristorante di pesce e a 200 metri uno di carne e pesce; in centro c'è di tutto."
+  ],
+  "fatti": [["Colazione", "Buffet dolce e salato fino alle 10"], ["Mezza pensione", "Antipasto, primo, secondo e contorno, acqua inclusa. Due menù combinabili"], ["Esigenze alimentari", "Intolleranze, vegetariani, vegani"], ["Bambini", "Menù bambini, seggioloni, pappe su richiesta"]]
+ },
+ "prezzi": {
+  "da": 90,
+  "da_unita": "a camera a notte",
+  "da_nota": "Fascia di giugno e settembre indicata dalla struttura",
+  "nota": "Fasce a camera a notte indicate dalla struttura. Il prezzo vero te lo dice lei, sulle tue date. La formula che vendono di più è la mezza pensione.",
+  "righe": [["Maggio", "da chiedere"], ["Giugno", "90 - 130 €"], ["Luglio", "da chiedere"], ["Agosto", "130 - 180 €"], ["Settembre", "90 - 130 €"], ["Ottobre", "da chiedere"]],
+  "condizioni": "Nessun soggiorno minimo, anche una notte, e arrivo libero anche in alta stagione. Cane: supplemento a notte. Sul sito dell'hotel ci sono offerte per prenotare diretto."
+ },
+ "recensioni": {
+  "data": "19 dicembre 2026",
+  "google": {"voto": "4,1", "numero": 329},
+  "booking": {"voto": "7,8", "numero": 263},
+  "tripadvisor": {"voto": "4,0", "numero": 322},
+  "frase": "Posizione e vista mare splendide, personale gentile e camere pulite. Hotel un po' datato e poca scelta a cena.",
+  "frase_fonte": "la somma di quello che scrivono",
+  "temi_positivi": [
+   {"tema": "La posizione e la vista dal balcone", "cit": "La posizione fronte mare è meravigliosa.", "fonte": "Booking.com"},
+   {"tema": "La pulizia", "cit": "La pulizia e l'ordine delle camere sono impeccabili.", "fonte": "Booking.com"},
+   {"tema": "Il personale", "cit": "Il personale è molto gentile e disponibile.", "fonte": "Booking.com"},
+   {"tema": "La colazione", "cit": "Ottima e abbondante, con prodotti tipici preparati al momento.", "fonte": "Booking.com"},
+   {"tema": "La cura quotidiana", "cit": "Cambio asciugamani ogni giorno.", "fonte": "Google"}
+  ],
+  "temi_negativi": [
+   {"tema": "La spiaggetta davanti", "cit": "Piccola e con scogli: per la sabbia si va a 300 metri.", "fonte": "Tripadvisor, più recensioni"},
+   {"tema": "Zanzare e aria condizionata rumorosa", "cit": "Non rendono agevole dormire con le finestre aperte.", "fonte": "Booking.com"},
+   {"tema": "Quattro stelle sentite strette", "cit": "La posizione è ciò che vende.", "fonte": "Tripadvisor"}
+  ]
+ },
+ "per_chi": {
+  "si": ["Famiglie con bambini: centro vicino, tutto a piedi, spiaggia con bagnino davanti (così i ragazzi più grandi ci vanno da soli)", "Coppie: posto tranquillo, balcone sul mare, paesaggio da cartolina", "Chi viaggia con il cane: accettati di ogni taglia, in camera, al ristorante e in spiaggia", "Chi vuole girare il Salento con una base in mezzo"],
+  "no": ["Vuoi la sabbia sotto il balcone: davanti c'è una spiaggetta con scogli, la sabbia è a 300 metri", "Cerchi piscina o centro benessere: qui non ci sono", "Vuoi la pensione completa: c'è fino alla mezza", "Pretendi quattro stelle nuove di zecca: la struttura ha qualche anno, lo dicono anche gli ospiti"]
+ },
+ "dintorni_claim": "In mezzo tra Porto Cesareo e Punta Prosciutto. Il resto sta a un giro di macchina.",
+ "dintorni": [
+  {"nome": "Spiaggia di Torre Lapillo", "dist": "300 m a piedi", "href": "spiagge/spiaggia-di-torre-lapillo/"},
+  {"nome": "Porto Cesareo", "dist": "7 km", "href": "salento/porto-cesareo/"},
+  {"nome": "Punta Prosciutto", "dist": "8 km", "href": "salento/punta-prosciutto/"},
+  {"nome": "Porto Selvaggio", "dist": "15 km", "href": "spiagge/porto-selvaggio/"},
+  {"nome": "Nardò", "dist": "18 km", "href": "salento/nardo/"},
+  {"nome": "Gallipoli", "dist": "35 km", "href": "salento/gallipoli/"},
+  {"nome": "Lecce", "dist": "32 km", "href": "salento/lecce/"}
+ ],
+ "faq": [
+  ["Com'è la spiaggia davanti all'hotel?", "È la spiaggia della struttura, con bagnino, a meno di tre minuti e senza strade da attraversare. È piccola e con qualche scoglio: la lunga spiaggia di sabbia di Torre Lapillo comincia a 300 metri. Ombrellone e due lettini 25 € al giorno, 30 € ad agosto."],
+  ["E il parcheggio?", "Scoperto e videosorvegliato a 500 metri: 5 € al giorno in bassa stagione, 10 € in alta. Intorno ci sono parcheggi gratuiti, facili tranne nelle due settimane centrali di agosto."],
+  ["Posso portare il cane?", "Sì, di ogni taglia, con un supplemento a notte. Può stare in camera da solo, al ristorante e in spiaggia."],
+  ["Quando è aperto?", "Nel 2027 dal 1° maggio al 31 ottobre. La mezza pensione c'è da giugno a settembre. Le date te le conferma la struttura."],
+  ["C'è un soggiorno minimo?", "No, anche una notte, e l'arrivo è libero anche a luglio e agosto."],
+  ["La richiesta mi impegna?", "No. È gratis e senza impegno: ti risponde la struttura, di solito entro 4 ore, poi decidi tu."]
+ ],
+ "fonti_testo": "Dal questionario compilato dall'hotel a dicembre 2026, dal suo sito e dalle recensioni pubbliche su Google, Booking e Tripadvisor. Non ci abbiamo dormito: te lo diciamo.",
+ "da_confermare": ["le quattro stelle (il sito non le dichiara, due portali dicono tre)", "le distanze dal centro e dalle spiagge vicine", "i prezzi fuori da giugno, agosto e settembre", "il costo del supplemento cane"],
+ "foto": [
+  {"src": "foto/1.jpg", "alt": "Hotel Alba visto dal mare"},
+  {"src": "foto/2.jpg", "alt": "La spiaggia di Torre Lapillo"},
+  {"src": "foto/3.jpg", "alt": "Hotel Alba, la facciata sul lungomare"},
+  {"src": "foto/4.jpg", "alt": "Camera matrimoniale con balcone"},
+  {"src": "foto/5.jpg", "alt": "Camera Superior"},
+  {"src": "foto/6.jpg", "alt": "Camera tripla fronte mare"},
+  {"src": "foto/7.jpg", "alt": "Un tavolo del ristorante vista mare"},
+  {"src": "foto/8.jpg", "alt": "Frutti di mare del ristorante"}
+ ]
+}

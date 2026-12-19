@@ -852,3 +852,26 @@ body.barra-sempre footer{padding-bottom:88px}
 .m-foglio .modulo-passi{margin-right:0}
 .m-foglio .h-card-x{position:absolute;top:12px;right:12px}
 .m-foglio #campi:has(#step2:not([hidden])) .modulo-testa{display:none}
+/* schede hotel dai dati veri (schede_vere.py) */
+.h-fatti{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin:0}
+.h-fatti>div{padding:12px 14px;border-radius:12px;background:var(--cream)}
+.h-fatti dt{font-size:.8rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
+.h-fatti dd{margin:4px 0 0;font-size:.98rem;color:var(--ink)}
+.h-sez .testo-h+.h-fatti{margin-top:18px}
+.h-cam-meta{font-size:.86rem!important;font-weight:700;color:var(--navy)!important;margin-bottom:6px}
+.h-voti{margin-bottom:18px}
+.h-voti em{display:block;font-style:normal;font-size:.82rem;color:var(--muted)}
+.h-frase{margin:0 0 20px;padding:18px 22px;background:var(--cream);border-radius:12px}
+.h-frase p{font-size:1.1rem;font-weight:600;color:var(--navy);margin:0}
+.h-frase cite{display:block;margin-top:6px;font-style:normal;font-size:.86rem;color:var(--muted)}
+.h-temi{list-style:none;padding:0;margin:0}
+.h-temi li{margin:0 0 10px;font-size:.96rem}
+.h-temi li b{display:block}
+.h-temi li q{color:var(--muted)}
+.h-temi li small{display:block;color:var(--muted);font-size:.78rem}
+.h-dintorni ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px}
+.h-dintorni li a,.h-dintorni li span{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--navy);font-weight:600}
+.h-dintorni li small{font-weight:500;color:var(--muted)}
+.h-prezzi-nota{margin-top:12px;font-size:.92rem;color:var(--muted)}
+.h-fonti p{color:var(--muted);font-size:.94rem;max-width:72ch}
+@media (max-width:600px){.h-fatti,.h-dintorni ul{grid-template-columns:minmax(0,1fr)}}
